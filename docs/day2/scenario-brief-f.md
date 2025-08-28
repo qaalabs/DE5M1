@@ -1,5 +1,7 @@
 # Group F: Data Governance & Security Department
 
+> **Your Challenge**: Identify the biggest data challenge that puts TechMart at greatest risk from a governance and compliance perspective.
+
 ## Current Business Situation
 
 TechMart's rapid growth has created a data governance nightmare. Following a recent potential GDPR breach (employee exported customer emails to personal laptop), the CEO mandated a complete review of data practices. The company faces potential fines and has no clear picture of what data they hold, where it's stored, or who has access.

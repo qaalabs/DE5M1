@@ -1,5 +1,7 @@
 # Group C: Marketing & Campaigns Department
 
+> **Your Challenge**: Identify the biggest data challenge preventing this department from optimising their marketing spend and proving ROI.
+
 ## Current Business Situation
 
 TechMart's Marketing team spends £2.1M annually across digital channels (Google Ads, Facebook, Instagram, email campaigns, influencer partnerships) but cannot accurately measure which investments actually drive profitable customers. They suspect 40% of their budget is wasted but don't know which 40%.

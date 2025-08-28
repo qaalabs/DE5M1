@@ -1,5 +1,7 @@
 # Group E: Operational Dashboards Department
 
+> **Your Challenge**: Identify the biggest data challenge preventing this department from providing real-time business intelligence to leadership.
+
 ## Current Business Situation
 
 TechMart's executive team and department heads make critical business decisions without real-time visibility into operations. The CEO gets weekly PowerPoint reports that take 2 days to compile, but by then the data is already outdated. Department managers use different KPIs and can't compare performance across the business.

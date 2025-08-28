@@ -1,5 +1,7 @@
 # Group B: Inventory & Supply Chain Department
 
+> **Your Challenge**: Identify the one biggest data challenge that prevents this department from achieving optimal inventory management.
+
 ## Current Business Situation
 
 TechMart's Inventory team faces a classic retail nightmare: they're constantly running out of popular items whilst being stuck with £2.8M worth of dead stock. The business loses an estimated £450K monthly due to stockouts and overstock situations.

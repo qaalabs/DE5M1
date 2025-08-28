@@ -1,5 +1,7 @@
 # Group A: Customer Analytics Department
 
+> **Your Challenge**: Identify the biggest data challenge that prevents this department from achieving their success metrics.
+
 ## Current Business Situation
 
 TechMart's Customer Analytics team is struggling to understand their customers. Despite having 2.3 million registered users and processing 50,000 orders monthly, they can't answer basic questions like "What should we recommend to Customer X?" or "Which customers are likely to churn next month?"

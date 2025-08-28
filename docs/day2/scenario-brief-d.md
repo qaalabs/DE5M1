@@ -1,5 +1,7 @@
 # Group D: Financial Reporting Department
 
+> **Your Challenge**: Identify the biggest data challenge preventing this department from achieving timely, accurate financial reporting.
+
 ## Current Business Situation
 
 TechMart's Finance team struggles with month-end closes that take 12 working days to complete (industry best practice: 3-5 days). The CFO lacks confidence in real-time financial data, making strategic decisions based on information that's often 6-8 weeks old. Auditors have raised concerns about data reconciliation processes.

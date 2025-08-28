@@ -9,6 +9,8 @@
 
 ### TechMart Department Briefs
 
+🔽
+
 ---
 
 ### Group A: Customer Analytics
