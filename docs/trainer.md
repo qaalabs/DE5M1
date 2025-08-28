@@ -25,6 +25,10 @@
 
 ### Session 1
 
+- **Discussion**: Introductions
+- Setup: The TechMart Challenge
+- **Breakout**: Challenge investigation
+- **Report-Back**: Department's main challenge
 
 ### Session 2
 

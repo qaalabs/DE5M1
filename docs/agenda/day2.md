@@ -3,6 +3,10 @@
 ## Session 1
 
 - `09:30` Welcome (10 mins)
+- `09:40` **Discussion**: Introductions (20 mins)
+- `10:00` Setup: The TechMart Challenge (10 mins)
+- `10:10` **Breakout**: Challenge investigation (10 mins)
+- `10:20` **Report-Back**: Department's main challenge (10 mins)
 
 ## ☕ Morning Break
 
