@@ -1,4 +1,4 @@
-## <mark>Each person in the group give a brief introduction</mark>
+## <mark>Each person in the group gives a brief introduction</mark>
 
 ### Quick roundtable
 
