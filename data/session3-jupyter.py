@@ -1,364 +1,462 @@
-# Session 2: Python for Data Processing - TechMart Data Cleaning
-# Jupyter Notebook Format
+# Session 3: Simple ETL Pipeline - Jupyter Notebook Format
 
 # Cell 1: [Markdown]
 """
-# Session 2: Python for Data Processing 🐍
+# Session 3: Building an ETL Pipeline!
+
+**What is ETL?**
+- **E**xtract: Get data from sources (files, databases)
+- **T**ransform: Clean and process the data  
+- **L**oad: Save the cleaned data somewhere useful
 
 **Learning Objectives:**
-- Load and explore messy data with pandas
-- Apply common data cleaning techniques
-- Connect Python to SQL databases
-- Understand how Python complements SQL in data pipelines
+- Understand the ETL concept
+- Build a simple but complete data pipeline
+- See how SQL and Python work together
+- Prepare for the advanced modules ahead
 
-**Duration:** 70 minutes
-- 15 mins: Overview and exploration
-- 40 mins: Hands-on cleaning challenges
-- 15 mins: Database connections
-
-Let's clean up TechMart's messy data!
+Let's turn TechMart's messy data into business insights!
 """
 
-# Cell 2: [Code] - Setup and Imports
+# Cell 2: [Code] - Imports and setup
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
+from datetime import datetime
 
-print("📦 Libraries loaded successfully!")
-print("Python version:", pd.__version__)
+print("ETL Pipeline Setup")
+print("=" * 30)
+print("Libraries loaded")
+print(f"Pipeline started at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
 
 # Cell 3: [Markdown]
 """
-## 🔍 Part 1: Load and Explore the Data (15 minutes)
+## STEP 1: EXTRACT - Getting Our Data
 
-First, let's see what we're working with. TechMart's data is... interesting! 😅
+The first step in any ETL pipeline is getting the data from wherever it lives.
+For TechMart, that's their messy CSV file we've been working with.
+
+**In the real world, you might extract from:**
+- Databases (SQL Server, PostgreSQL, etc.)
+- APIs (REST endpoints, web services)
+- Files (CSV, JSON, Excel, etc.)
+- Streaming data (Kafka, event streams)
+- Cloud storage (S3, Azure Blob, etc.)
 """
 
-# Cell 4: [Code] - Load the messy data
-# Load TechMart's messy CSV data
+# Cell 4: [Code] - Extract step
+print("STEP 1: EXTRACT - Getting our data")
+print("=" * 40)
+
+# Extract from CSV file
+print("Loading TechMart data from CSV file...")
 df = pd.read_csv('techmart_messy_data.csv')
 
-print("=== INITIAL DATA EXPLORATION ===")
-print(f"📊 Shape: {df.shape[0]} rows, {df.shape[1]} columns")
-print(f"\n📋 Columns: {df.columns.tolist()}")
+print(f"Successfully extracted {len(df)} rows of data")
+print(f"Columns found: {list(df.columns)}")
 
-# Cell 5: [Code] - First look at the data
-# Take a peek at what we're dealing with
-print("👀 First 5 rows:")
-df.head()
+# Quick peek at what we extracted
+print("\nSample of extracted data:")
+print(df.head(3))
 
-# Cell 6: [Code] - Data types and missing values
-print("🔍 Data Types:")
-print(df.dtypes)
-print(f"\n❓ Missing Values:")
-print(df.isnull().sum())
-
-# Cell 7: [Markdown]
+# Cell 5: [Markdown]
 """
-### 🤔 What problems do you see?
+## STEP 2: TRANSFORM - Cleaning Our Data
 
-Look at the data above and discuss with your pair:
-1. What data quality issues can you spot?
-2. Which columns need cleaning?
-3. How would these problems affect business analysis?
+This is where the magic happens! We take messy, inconsistent data and make it useful.
 
-**Write your observations here:**
+**Today we'll apply these transformations:**
+1. Fix missing values
+2. Standardise categories
+3. Clean price data
+4. Add useful business columns
+5. Flag data quality issues
+
+**Run each cell below to see the transformations in action!**
 """
 
-# Cell 8: [Code] - Explore categories
-print("📂 Unique categories:")
-print(df['Category'].value_counts())
-print(f"\n📧 Email formats:")
-print(df['Email'].head(10))
+# Cell 6: [Code] - Start transformations
+print("STEP 2: TRANSFORM - Cleaning our data")
+print("=" * 40)
 
-# Cell 9: [Markdown]
-"""
-## 🧹 Part 2: Data Cleaning Challenges (40 minutes)
+# Create a copy to work with (good practice!)
+df_clean = df.copy()
+print(f"Created working copy with {len(df_clean)} rows")
 
-Work in pairs to tackle these challenges. Start with Challenge 1 and work your way through.
-Each challenge builds your pandas skills step by step!
-"""
+# Cell 7: [Code] - Transformation 1: Fix missing values
+print("\n--- Transformation 1: Fix missing values ---")
 
-# Cell 10: [Markdown]
-"""
-### 🎯 Challenge 1: Fix Inconsistent Categories (8 minutes)
+# Count missing values before
+missing_before = df_clean.isnull().sum().sum()
+print(f"Missing values before: {missing_before}")
 
-**Problem:** Categories are inconsistent - "laptop", "Laptop", "phone", "smartphone"
+# Fix missing phone numbers
+df_clean['Phone'] = df_clean['Phone'].fillna('Not provided')
 
-**Your Task:** Standardise all category names
+# Fix any other missing values you find
+df_clean['Notes'] = df_clean['Notes'].fillna('No notes')
 
-**Hint:** Use `.str.lower()` and create a mapping dictionary
-"""
+missing_after = df_clean.isnull().sum().sum()
+print(f"Missing values after: {missing_after}")
+print(f"Fixed {missing_before - missing_after} missing values!")
 
-# Cell 11: [Code] - Challenge 1 - Students fill this in
-# TODO: Create a mapping dictionary to standardise categories
-# Example: {'laptop': 'Laptops', 'phone': 'Smartphones', ...}
+# Cell 8: [Code] - Transformation 2: Standardise categories
+print("\n--- Transformation 2: Standardise categories ---")
 
-category_mapping = {
-    # YOUR CODE HERE
+print("Categories before cleaning:")
+print(df_clean['Category'].value_counts())
+
+# Simple standardisation approach
+df_clean['Category'] = df_clean['Category'].str.lower().str.strip()
+
+# Replace variations with standard names
+replacements = {
+    'laptop': 'laptops',
+    'phone': 'smartphones', 
+    'smartphone': 'smartphones',
+    'accessory': 'accessories',
+    'gaming': 'gaming'
 }
 
-# TODO: Apply the mapping to create a new 'Category_Clean' column
-# Hint: df['Category_Clean'] = df['Category'].str.lower().map(category_mapping)
+for old, new in replacements.items():
+    df_clean['Category'] = df_clean['Category'].str.replace(old, new)
 
-# Test your solution
-print("Original categories:", df['Category'].unique())
-# print("Cleaned categories:", df['Category_Clean'].unique())
+print("\nCategories after cleaning:")
+print(df_clean['Category'].value_counts())
+print("Categories standardised!")
 
-# Cell 12: [Markdown]
-"""
-### 💰 Challenge 2: Clean Price Data (8 minutes)
+# Cell 9: [Code] - Transformation 3: Clean price data
+print("\n--- Transformation 3: Clean price data ---")
 
-**Problem:** Prices have different formats: "£1299.99", "749.99", "£649.99 + £89.99"
-
-**Your Task:** Extract clean numeric prices
-
-**Hint:** Remove £ symbols, handle additions, convert to float
-"""
-
-# Cell 13: [Code] - Challenge 2 - Students fill this in
-def clean_price(price_str):
-    """
-    Clean price strings to extract numeric values
-    Handle formats like: "£1299.99", "749.99", "£649.99 + £89.99"
-    """
-    if pd.isna(price_str):
-        return None
+def simple_price_clean(price_text):
+    """Clean price data - remove symbols and convert to numbers"""
+    if pd.isna(price_text):
+        return 0.0
     
-    # TODO: Your code here
-    # Steps:
-    # 1. Convert to string and remove £ symbols
-    # 2. Handle "+" for multiple prices (maybe take the first one?)
-    # 3. Convert to float
-    # 4. Handle any errors
+    # Convert to string and clean up
+    clean_price = str(price_text).replace('£', '').replace(',', '').strip()
     
-    return float(price_str)  # Replace this line
-
-# Test with a few examples
-test_prices = ["£1299.99", "749.99", "£649.99 + £89.99"]
-for price in test_prices:
-    # cleaned = clean_price(price)
-    # print(f"{price} -> {cleaned}")
-    pass
-
-# Apply to the dataframe
-# df['Price_Clean'] = df['Price'].apply(clean_price)
-
-# Cell 14: [Markdown]
-"""
-### 📅 Challenge 3: Standardise Date Formats (8 minutes)
-
-**Problem:** Dates in different formats: "01/03/2024", "2/3/24", "March 2024"
-
-**Your Task:** Convert all dates to standard datetime format
-
-**Hint:** Use `pd.to_datetime()` with `errors='coerce'`
-"""
-
-# Cell 15: [Code] - Challenge 3 - Students fill this in
-def clean_date(date_str):
-    """
-    Convert various date formats to standard datetime
-    """
-    if pd.isna(date_str):
-        return None
+    # Handle multiple prices (just take the first one for simplicity)
+    if '+' in clean_price:
+        clean_price = clean_price.split('+')[0].strip()
     
-    # TODO: Your code here
-    # Handle special cases like "March 2024"
-    # Use pd.to_datetime() for standard formats
+    # Handle negative prices (returns)
+    if clean_price.startswith('-'):
+        clean_price = clean_price[1:]  # Remove minus sign for now
     
-    return pd.to_datetime(date_str, errors='coerce')
-
-# Test your function
-test_dates = ["01/03/2024", "2/3/24", "March 2024"]
-for date in test_dates:
-    # cleaned = clean_date(date)
-    # print(f"{date} -> {cleaned}")
-    pass
-
-# Apply to dataframe
-# df['Order_Date_Clean'] = df['Order Date'].apply(clean_date)
-
-# Cell 16: [Markdown]
-"""
-### 👥 Challenge 4: Identify Duplicate Customers (8 minutes)
-
-**Problem:** Same customers with different email formats or contact details
-
-**Your Task:** Find and flag potential duplicate customers
-
-**Hint:** Group by customer name and check for variations
-"""
-
-# Cell 17: [Code] - Challenge 4 - Students fill this in
-# Find customers who appear multiple times
-name_counts = df['Customer Name'].value_counts()
-duplicates = name_counts[name_counts > 1]
-
-print("🔍 Customers appearing multiple times:")
-print(duplicates)
-
-# Look at the duplicate records in detail
-for name in duplicates.index[:3]:  # Show first 3
-    print(f"\n--- {name} ---")
-    customer_records = df[df['Customer Name'] == name][['Customer Name', 'Email', 'Phone']]
-    print(customer_records)
-
-# TODO: Create a function to flag duplicates
-def flag_duplicates(df):
-    """Flag rows that might be duplicate customers"""
-    # Your code here
-    # Ideas: Check for same name with different emails/phones
-    return df
-
-# Cell 18: [Markdown]
-"""
-### 🔧 Challenge 5: Add Useful Columns (8 minutes)
-
-**Problem:** Missing business-useful information
-
-**Your Task:** Add columns that would help TechMart's business analysis
-
-**Ideas:**
-- High value item flag (>£500)
-- Customer type (based on total spending)
-- Order month
-- Price category (budget/mid-range/premium)
-"""
-
-# Cell 19: [Code] - Challenge 5 - Students fill this in
-# TODO: Add useful business columns
-
-# Example: Flag expensive items
-# df['High_Value'] = df['Price_Clean'] > 500
-
-# TODO: Add more useful columns
-# Ideas:
-# - df['Order_Month'] = df['Order_Date_Clean'].dt.month
-# - df['Customer_Type'] = based on total spending
-# - df['Price_Category'] = budget/mid/premium based on price ranges
-
-print("✅ Added business intelligence columns!")
-
-# Cell 20: [Markdown]
-"""
-## 📊 Part 3: Database Connections (15 minutes)
-
-Now let's connect our cleaned Python data back to the database we created this morning!
-"""
-
-# Cell 21: [Code] - Database connection setup
-# Note: This requires sqlalchemy and pyodbc
-try:
-    import sqlalchemy as sa
-    from sqlalchemy import create_engine
-    print("✅ Database libraries imported")
-except ImportError:
-    print("❌ Need to install: pip install sqlalchemy pyodbc")
-
-# Database connection (update with your details)
-connection_string = "mssql+pyodbc://your_server/TechMart?driver=ODBC+Driver+17+for+SQL+Server"
-
-def connect_to_database():
-    """Connect to TechMart database"""
+    # Convert to float
     try:
-        engine = create_engine(connection_string)
-        print("✅ Connected to TechMart database")
-        return engine
-    except Exception as e:
-        print(f"❌ Connection failed: {e}")
-        return None
+        return float(clean_price)
+    except ValueError:
+        return 0.0
 
-# Cell 22: [Code] - Load original SQL data for comparison
-def compare_with_sql_data():
-    """Compare our Python cleaning with original SQL data"""
-    engine = connect_to_database()
-    
-    if engine:
-        # Load data from this morning's database
-        sql_query = """
-        SELECT c.FirstName + ' ' + c.LastName as CustomerName,
-               p.ProductName, p.Price, o.OrderDate
-        FROM Orders o
-        JOIN Customers c ON o.CustomerID = c.CustomerID  
-        JOIN OrderItems oi ON o.OrderID = oi.OrderID
-        JOIN Products p ON oi.ProductID = p.ProductID
-        """
-        
-        sql_data = pd.read_sql(sql_query, engine)
-        print(f"📊 SQL data shape: {sql_data.shape}")
-        print(f"📊 Python cleaned data shape: {df.shape}")
-        
-        return sql_data
-    
-    return None
+# Apply price cleaning
+print("Sample prices before:")
+print(df_clean['Price'].head(3).tolist())
 
-# Run the comparison
-# sql_data = compare_with_sql_data()
+df_clean['Price_Clean'] = df_clean['Price'].apply(simple_price_clean)
 
-# Cell 23: [Code] - Save cleaned data back to database
-def save_to_database(df_clean):
-    """Save our cleaned pandas data to SQL Server"""
-    engine = connect_to_database()
-    
-    if engine:
-        try:
-            # Save to a new table
-            df_clean.to_sql('Python_Cleaned_Data', engine, 
-                          if_exists='replace', index=False)
-            print("✅ Cleaned data saved to Python_Cleaned_Data table")
-        except Exception as e:
-            print(f"❌ Save failed: {e}")
+print("Sample prices after:")
+print(df_clean['Price_Clean'].head(3).tolist())
+print("Prices cleaned and converted to numbers!")
 
-# Save your cleaned data
-# save_to_database(df)
+# Cell 10: [Code] - Transformation 4: Add business value
+print("\n--- Transformation 4: Add useful business columns ---")
 
-# Cell 24: [Markdown]
+# Add order month (simple version - all March 2024)
+df_clean['Order_Month'] = 'March 2024'
+
+# Flag expensive items
+df_clean['High_Value_Item'] = df_clean['Price_Clean'] > 500
+
+# Count how many customers appear multiple times  
+customer_counts = df_clean['Customer Name'].value_counts()
+df_clean['Repeat_Customer'] = df_clean['Customer Name'].map(customer_counts) > 1
+
+# Add price category
+def price_category(price):
+    if price < 100:
+        return 'Budget'
+    elif price < 500:
+        return 'Mid-Range'
+    else:
+        return 'Premium'
+
+df_clean['Price_Category'] = df_clean['Price_Clean'].apply(price_category)
+
+# Summary of what we added
+high_value_count = df_clean['High_Value_Item'].sum()
+repeat_customer_count = df_clean['Repeat_Customer'].sum()
+
+print(f"Added business columns:")
+print(f"   Order month for all records")
+print(f"   {high_value_count} high-value items identified")
+print(f"   {repeat_customer_count} repeat customer records found") 
+print(f"   Price categories assigned to all items")
+
+# Cell 11: [Markdown]
 """
-## 🎯 Wrap-up and Reflection
+## STEP 3: LOAD - Saving Our Cleaned Data
 
-### What did you learn today?
+Now we save our beautiful, clean data somewhere useful! 
 
-**SQL Skills (Morning):**
-- Database design and normalisation
-- SQL queries and joins
-- Structured data storage
+**Loading options in the real world:**
+- Database tables (most common)
+- Data warehouses (for analytics)
+- Cloud storage (for big data)
+- APIs (to other systems)
+- Files (for sharing or backup)
 
-**Python Skills (Afternoon):**
-- Data exploration with pandas
-- Cleaning messy real-world data
-- Connecting Python to databases
-
-### Discussion Questions:
-1. When would you use SQL vs Python for data processing?
-2. What was the trickiest part of cleaning the TechMart data?
-3. How does this relate to what you'll learn in the upcoming modules?
-
-### Next Steps:
-- **Module 4 (Planning):** Design data products properly
-- **Module 5 (Development):** Build production systems  
-- **Module 6 (Operations):** Monitor and maintain pipelines
+Today we'll save to CSV (simple) and show how database loading works.
 """
 
-# Cell 25: [Code] - Final summary
-print("🎉 SESSION 2 COMPLETE!")
+# Cell 12: [Code] - Load step
+print("STEP 3: LOAD - Saving our cleaned data")
 print("=" * 40)
-print("✅ Loaded and explored messy data")
-print("✅ Applied data cleaning techniques") 
-print("✅ Connected Python to SQL database")
-print("✅ Ready for tomorrow's ETL pipeline session!")
 
-# Cell 26: [Markdown]
+# Save to CSV file
+output_filename = f'techmart_cleaned_{datetime.now().strftime("%Y%m%d_%H%M")}.csv'
+df_clean.to_csv(output_filename, index=False)
+
+print(f"Cleaned data saved to: {output_filename}")
+print(f"Saved {len(df_clean)} rows and {len(df_clean.columns)} columns")
+
+# Show what we accomplished
+original_columns = len(df.columns)
+new_columns = len(df_clean.columns)
+added_columns = new_columns - original_columns
+
+print(f"\nTRANSFORMATION SUMMARY:")
+print(f"   Started with: {len(df)} rows, {original_columns} columns")
+print(f"   Ended with: {len(df_clean)} rows, {new_columns} columns")
+print(f"   Added {added_columns} new business value columns")
+
+# Cell 13: [Markdown]
 """
-## 🏠 Homework (Optional)
+## STEP 4: VALIDATE - Checking Our Work
 
-If you want to practice more:
+Good data engineers always validate their pipelines! Let's make sure everything worked correctly.
 
-1. **Load your workplace data** into pandas and explore it
-2. **Try the cleaning techniques** on your own datasets
-3. **Think about data quality** - what issues does your organisation face?
-4. **Read about ETL pipelines** - we'll build one in Session 3!
-
-Great work today! 👏
+**Common validation checks:**
+- Data types are correct
+- No unexpected missing values
+- Business rules are satisfied
+- Row counts make sense
+- Distributions look reasonable
 """
+
+# Cell 14: [Code] - Validation step
+print("STEP 4: VALIDATE - Checking our work")
+print("=" * 40)
+
+# Validation checks
+validation_results = []
+
+# Check 1: No unexpected missing values in key columns
+key_columns = ['Customer Name', 'Product', 'Price_Clean']
+for col in key_columns:
+    missing_count = df_clean[col].isnull().sum()
+    passed = missing_count == 0
+    validation_results.append((f"No missing {col}", passed))
+    if not passed:
+        print(f" Found {missing_count} missing values in {col}")
+
+# Check 2: All prices are positive numbers
+positive_prices = (df_clean['Price_Clean'] >= 0).all()
+validation_results.append(("All prices are non-negative", positive_prices))
+
+# Check 3: Categories are standardised
+max_categories = 10  # Should have reasonable number of categories
+category_count = df_clean['Category'].nunique()
+categories_ok = category_count <= max_categories
+validation_results.append((f"Categories standardised ({category_count} unique)", categories_ok))
+
+# Check 4: High value items flagged correctly
+high_value_check = df_clean[df_clean['High_Value_Item'] == True]['Price_Clean'].min() > 500
+validation_results.append(("High value items correctly flagged", high_value_check))
+
+# Print validation results
+print("VALIDATION RESULTS:")
+passed_count = 0
+for check_name, passed in validation_results:
+    status = "✅ PASS" if passed else "❌ FAIL"
+    print(f"   {status}: {check_name}")
+    if passed:
+        passed_count += 1
+
+overall_success = passed_count == len(validation_results)
+print(f"\nOverall Pipeline Status: {'🎉 SUCCESS' if overall_success else '⚠️ NEEDS ATTENTION'}")
+print(f"Passed {passed_count}/{len(validation_results)} validation checks")
+
+# Cell 15: [Markdown]
+"""
+Pick one exercise based on your comfort level:
+
+### 🟢 Exercise A: Business Analysis (Easier)
+Perfect if you're newer to Python - focus on using the cleaned data
+
+### 🟡 Exercise B: Pipeline Enhancement (Medium)  
+Good if you're comfortable with pandas - add new transformations
+
+### 🔴 Exercise C: Advanced Features (Harder)
+For confident Python users - add sophisticated pipeline features
+
+**Choose the exercise that challenges you appropriately!**
+"""
+
+# Cell 16: [Code] - Exercise A: Business Analysis (Easier)
+print("🟢 EXERCISE A: Business Analysis")
+print("Perfect for building confidence with pandas!")
+print("=" * 40)
+
+def exercise_a_analysis():
+    """Use our cleaned data to answer business questions"""
+    
+    print("Let's answer some business questions!")
+    
+    # Question 1: How many unique customers do we have?
+    unique_customers = df_clean['Customer Name'].nunique()
+    print(f"1. Unique customers: {unique_customers}")
+    
+    # Question 2: What's our most popular category?
+    top_category = df_clean['Category'].value_counts().index[0]
+    top_category_count = df_clean['Category'].value_counts().iloc[0]
+    print(f"2. Most popular category: {top_category} ({top_category_count} orders)")
+    
+    # TODO: Your turn! Answer these questions:
+    print("\nYour turn to investigate:")
+    print("3. What's the total value of all orders?")
+    # total_value = df_clean['Price_Clean'].sum()
+    
+    print("4. How many high-value items (>£500) do we have?")
+    # high_value_count = df_clean['High_Value_Item'].sum()
+    
+    print("5. Which customer appears most often in our data?")
+    # most_frequent_customer = df_clean['Customer Name'].value_counts().index[0]
+    
+    print("\nTry creating a simple summary report!")
+
+# Run Exercise A
+# exercise_a_analysis()
+
+# Cell 17: [Code] - Exercise B: Pipeline Enhancement (Medium)
+print("🟡 EXERCISE B: Pipeline Enhancement") 
+print("Add new transformations to make our pipeline even better!")
+print("=" * 40)
+
+def exercise_b_enhancement():
+    """Enhance our ETL pipeline with additional transformations"""
+    
+    print("🔧 Let's add more transformations!")
+    
+    # Enhancement 1: Email domain analysis
+    print("\n--- Email Domain Analysis ---")
+    # TODO: Extract email domains and see which are most common
+    # df_clean['Email_Domain'] = df_clean['Email'].str.split('@').str[1]
+    # print(df_clean['Email_Domain'].value_counts().head())
+    
+    # Enhancement 2: Order timing analysis  
+    print("\n--- Order Timing Analysis ---")
+    # TODO: If you have date data, analyze order patterns
+    # What day of week? What time of month?
+    
+    # Enhancement 3: Customer value scoring
+    print("\n--- Customer Value Scoring ---")
+    # TODO: Create a customer value score based on:
+    # - Total spending
+    # - Number of orders  
+    # - Recency of orders
+    
+    # Enhancement 4: Data quality scoring
+    print("\n--- Data Quality Scoring ---")
+    # TODO: Give each record a quality score based on:
+    # - Missing data
+    # - Consistent formatting
+    # - Reasonable values
+    
+    print("\nPick one enhancement and implement it!")
+
+# Run Exercise B
+# exercise_b_enhancement()
+
+# Cell 18: [Code] - Exercise C: Advanced Features (Harder)
+print("🔴 EXERCISE C: Advanced Pipeline Features")
+print("For confident Python users - let's build professional features!")
+print("=" * 40)
+
+def exercise_c_advanced():
+    """Add professional-grade pipeline features"""
+    
+    print("Professional pipeline features!")
+    
+    # Advanced 1: Error handling and logging
+    print("\n--- Error Handling ---")
+    # TODO: Add try/catch blocks and logging
+    # Create a proper logging system for the pipeline
+    
+    # Advanced 2: Data profiling
+    print("\n--- Data Profiling ---")
+    # TODO: Generate a data quality report
+    # - Missing value percentages
+    # - Data type consistency
+    # - Value distributions
+    # - Outlier detection
+    
+    # Advanced 3: Pipeline configuration
+    print("\n--- Configuration Management ---")
+    # TODO: Make the pipeline configurable
+    # - Column mappings in a config file
+    # - Transformation rules as parameters
+    # - Output destinations as settings
+    
+    # Advanced 4: Performance monitoring
+    print("\n--- Performance Monitoring ---")
+    # TODO: Add timing and performance metrics
+    # - How long each step takes
+    # - Memory usage monitoring
+    # - Row processing rates
+    
+    print("\nChoose one advanced feature to implement!")
+
+# Run Exercise C
+# exercise_c_advanced()
+
+# Cell 19: [Markdown]
+"""
+## Wrap-up: What You've Accomplished Today!
+
+### Today's Achievements:
+
+**Morning (SQL Skills):**
+- ✅ Designed a proper database structure
+- ✅ Created tables with relationships
+- ✅ Wrote complex SQL queries with joins
+- ✅ Understood normalisation principles
+
+**Afternoon (Python + ETL Skills):**
+- ✅ Loaded and explored messy data
+- ✅ Applied systematic data cleaning
+- ✅ Built your first ETL pipeline
+- ✅ Validated your results
+
+**You now understand the core data engineering workflow!**
+"""
+
+# Cell 20: [Code] - Final pipeline summary
+print("FINAL PIPELINE SUMMARY")
+print("=" * 50)
+
+print("WHAT YOU BUILT TODAY:")
+print("   EXTRACT: Read data from CSV files")
+print("   TRANSFORM: Cleaned and enriched the data") 
+print("   LOAD: Saved clean data to new files")
+print("   VALIDATE: Checked the pipeline worked correctly")
+
+print(f"\nFINAL NUMBERS:")
+print(f"   Input: {len(df)} messy records")
+print(f"   Output: {len(df_clean)} clean records") 
+print(f"   Added: {len(df_clean.columns) - len(df.columns)} new columns")
+print(f"   Quality: {passed_count}/{len(validation_results)} checks passed")
+
+print(f"\nPipeline completed at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+print("Congratulations!")
+

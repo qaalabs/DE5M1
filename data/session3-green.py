@@ -1,13 +1,13 @@
-# Session 4: Simple ETL Pipeline - Beginner Friendly (50 mins)
+# Session 3: Simple ETL Pipeline - Beginner Friendly
 # A gentle introduction to Extract, Transform, Load
 
 import pandas as pd
 
 # =============================================================================
-# STEP 1: EXTRACT - Get the data (10 mins demo)
+# STEP 1: EXTRACT - Get the data
 # =============================================================================
 
-print("🔍 STEP 1: EXTRACT - Getting our data")
+print("STEP 1: EXTRACT - Getting our data")
 print("=" * 40)
 
 # Extract from CSV file (simpler than database for beginners)
@@ -20,10 +20,10 @@ print("\nFirst 3 rows:")
 print(df.head(3))
 
 # =============================================================================
-# STEP 2: TRANSFORM - Clean the data (25 mins - pairs work)
+# STEP 2: TRANSFORM - Clean the data
 # =============================================================================
 
-print("\n🔧 STEP 2: TRANSFORM - Cleaning our data")
+print("\nSTEP 2: TRANSFORM - Cleaning our data")
 print("=" * 40)
 
 # Start with a copy of our data
