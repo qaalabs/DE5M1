@@ -1,3 +1,1 @@
-# Welcome to your new site
-
-Content is coming soon!
+# Welcome to DE5 ~ Module 1
