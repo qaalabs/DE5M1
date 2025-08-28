@@ -15,3 +15,4 @@
 **Normalisation check** (5 mins)
 
 - Screen share the "one big table" approach, chat responses on why it's problematic
+

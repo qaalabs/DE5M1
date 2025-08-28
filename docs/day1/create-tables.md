@@ -16,3 +16,4 @@
 **Quick exploration** (5 mins)
 
 - Everyone runs basic SELECTs, share interesting finds in chat
+
