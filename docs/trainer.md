@@ -39,6 +39,7 @@
 
 ### Session 3
 
+- **Discussion**: Architecture in the workplace
 
 ### Session 4
 

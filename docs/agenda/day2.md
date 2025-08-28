@@ -21,11 +21,13 @@
 
 ## Session 3
 
+- `13:20` **Discussion**: Architecture in the workplace (20 mins)
 
 ## ☕ Afternoon Break
 
 ## Session 4
 
+- `15:40` 💯 Evaluation (10 mins)
 
 ## Wrap up
 
