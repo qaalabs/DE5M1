@@ -28,7 +28,7 @@
 - **Discussion**: Introductions
 - Setup: The TechMart Challenge
 - **Breakout**: Challenge investigation
-- **Report-Back**: Department's main challenge
+- **Report-Back**: [Department's main challenge](day2/scenario-suggestions.md)
 
 ### Session 2
 
