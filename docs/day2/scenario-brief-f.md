@@ -1,12 +1,10 @@
-# TechMart Department Scenario Briefs
+# Group F: Data Governance & Security Department
 
-## Group F: Data Governance & Security Department
-
-### Current Business Situation
+## Current Business Situation
 
 TechMart's rapid growth has created a data governance nightmare. Following a recent potential GDPR breach (employee exported customer emails to personal laptop), the CEO mandated a complete review of data practices. The company faces potential fines and has no clear picture of what data they hold, where it's stored, or who has access.
 
-### Current Data Landscape
+## Current Data Landscape
 
 **Uncontrolled data sprawl:**
 
@@ -18,7 +16,7 @@ TechMart's rapid growth has created a data governance nightmare. Following a rec
 - **Data quality monitoring** → Manual spot-checks only
 - **Compliance documentation** → Outdated policies, no systematic monitoring
 
-### Key Stakeholders & Their Needs
+## Key Stakeholders & Their Needs
 
 - **CEO**: "I need assurance that we won't face regulatory fines or data breaches"
 - **Legal Counsel**: "We must be able to respond to GDPR requests within 30 days"
@@ -26,7 +24,7 @@ TechMart's rapid growth has created a data governance nightmare. Following a rec
 - **Data Protection Officer**: "We need systematic data discovery and classification"
 - **Department Heads**: "We need clear policies on what we can and can't do with data"
 
-### Current Pain Points
+## Current Pain Points
 
 - No centralised inventory of personal data held across the organisation
 - GDPR "Right to be Forgotten" requests take 45+ days to fulfill (legal limit: 30 days)
@@ -36,7 +34,7 @@ TechMart's rapid growth has created a data governance nightmare. Following a rec
 - Data retention policies exist but aren't systematically enforced
 - Recent audit found customer payment data in 3 unauthorised locations
 
-### Success Metrics
+## Success Metrics
 
 - Complete data inventory and classification within 90 days
 - Reduce GDPR request response time to under 15 days

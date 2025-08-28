@@ -1,12 +1,10 @@
-# TechMart Department Scenario Briefs
+# Group E: Operational Dashboards Department
 
-## Group E: Operational Dashboards Department
-
-### Current Business Situation
+## Current Business Situation
 
 TechMart's executive team and department heads make critical business decisions without real-time visibility into operations. The CEO gets weekly PowerPoint reports that take 2 days to compile, but by then the data is already outdated. Department managers use different KPIs and can't compare performance across the business.
 
-### Current Data Landscape
+## Current Data Landscape
 
 **Static reporting from multiple sources:**
 
@@ -18,7 +16,7 @@ TechMart's executive team and department heads make critical business decisions 
 - **Staff productivity** → HR system + manual time tracking (weekly summaries)
 - **Marketing performance** → Various platform exports consolidated in Excel
 
-### Key Stakeholders & Their Needs
+## Key Stakeholders & Their Needs
 
 - **CEO**: "I want to see business health at a glance when I start each morning"
 - **Operations Director**: "I need to spot problems before they become crises"
@@ -26,7 +24,7 @@ TechMart's executive team and department heads make critical business decisions 
 - **Customer Service Manager**: "I want to see customer satisfaction trends in real-time"
 - **Warehouse Manager**: "I need alerts before we run out of key products"
 
-### Current Pain Points
+## Current Pain Points
 
 - Executive reporting takes 16 person-hours weekly to compile
 - Critical issues discovered 2-3 days after they occur
@@ -35,7 +33,7 @@ TechMart's executive team and department heads make critical business decisions 
 - Decision-making based on outdated information
 - Emergency meetings called when problems could have been prevented
 
-### Success Metrics
+## Success Metrics
 
 - Real-time visibility into top 15 business KPIs
 - Reduce executive reporting preparation time by 80%

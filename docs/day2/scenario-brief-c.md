@@ -1,12 +1,10 @@
-# TechMart Department Scenario Briefs
+# Group C: Marketing & Campaigns Department
 
-## Group C: Marketing & Campaigns Department
-
-### Current Business Situation
+## Current Business Situation
 
 TechMart's Marketing team spends £2.1M annually across digital channels (Google Ads, Facebook, Instagram, email campaigns, influencer partnerships) but cannot accurately measure which investments actually drive profitable customers. They suspect 40% of their budget is wasted but don't know which 40%.
 
-### Current Data Landscape
+## Current Data Landscape
 
 **Disconnected measurement across channels:**
 
@@ -17,14 +15,14 @@ TechMart's Marketing team spends £2.1M annually across digital channels (Google
 - **Customer acquisition** → No unified tracking (can't connect ad click to long-term customer value)
 - **Influencer campaigns** → Manual tracking in spreadsheets (posts, engagement, estimated reach)
 
-### Key Stakeholders & Their Needs
+## Key Stakeholders & Their Needs
 
 - **Marketing Director**: "I need to prove marketing ROI to justify budget increases"
 - **Digital Marketing Manager**: "I want to shift budget to the best-performing channels but can't identify them"
 - **Content Team**: "We create content but don't know what actually drives sales"
 - **CEO**: "Marketing is our biggest expense after staff - I need confidence it's working"
 
-### Current Pain Points
+## Current Pain Points
 
 - Customer Acquisition Cost (CAC) varies from £12 to £67 depending on channel (but can't accurately track by channel)
 - Attribution window confusion: Google Analytics shows different conversion numbers than ad platforms
@@ -32,7 +30,7 @@ TechMart's Marketing team spends £2.1M annually across digital channels (Google
 - Social media drives engagement but unclear revenue impact
 - No way to calculate Customer Lifetime Value by acquisition source
 
-### Success Metrics
+## Success Metrics
 
 - Reduce overall Customer Acquisition Cost by 25%
 - Identify and reallocate budget from bottom 3 performing channels

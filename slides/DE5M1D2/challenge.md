@@ -1,9 +1,5 @@
 ## Breakout: Department's main challenge
 
-<a href="http://192.168.1.227:3000/s/de5m1-challenge" target="_blank">📒 Click here for group allocations</a>
-
-**Each group gets a different TechMart department focus:**
-
 - Group A: Customer Analytics
 - Group B: Inventory & Supply Chain
 - Group C: Marketing & Campaigns
