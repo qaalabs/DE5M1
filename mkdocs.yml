@@ -1,5 +1,5 @@
 # Site name
-site_name: DE5M1 - Apprenticeship Materials
+site_name: Module 1 - Fundamentals of Data Engineering
 dev_addr: '0.0.0.0:8000'
 
 # Navigation menu
@@ -9,7 +9,8 @@ nav:
   - Agenda:
     - Day 2: agenda/day2.md
 
-  - "Day 2":
+  - "Day 2 - Plan ~ Build ~ Run":
+    - "Welcome": day2/welcome.md
     - "Department's main challenge": day2/scenario-suggestions.md
 
   - Resources: resources.md

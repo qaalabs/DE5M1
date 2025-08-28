@@ -1,8 +1,8 @@
-# Daily Schedule
+# Day 2 - Plan ~ Build ~ Run
 
 ## Session 1
 
-- `09:30` Welcome (10 mins)
+- `09:30` [Welcome](../day2/welcome.md) (10 mins)
 - `09:40` **Discussion**: Introductions (20 mins)
 - `10:00` Setup: The TechMart Challenge (10 mins)
 - `10:10` **Breakout**: Challenge investigation (10 mins)

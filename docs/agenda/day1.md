@@ -1,4 +1,4 @@
-# Daily Schedule
+# Day 1 - Databases, Python, & ETL
 
 ## Session 1
 
