@@ -1,10 +1,25 @@
 # Site name
-site_name: SITE NAME
+site_name: DE5M1 - Apprenticeship Materials
 dev_addr: '0.0.0.0:8000'
 
 # Navigation menu
 nav:
   - Overview: index.md
+
+  - Agenda:
+    - Day 1: agenda/day1.md
+
+  - "Day 1":
+    - "Trainer demo of create tables": day1/create-tables.md
+
+  - Resources: resources.md
+
+not_in_nav: |
+  404.md
+  trainer.md
+  day1/database-design.md
+  day1/writing-queries.md
+
 
 # Theme
 theme:
@@ -14,8 +29,6 @@ theme:
     name: material
     icon:
       logo: material/database
-    static_templates:
-      - 404.html
 
 # Extensions
 markdown_extensions:
@@ -58,3 +71,5 @@ markdown_extensions:
 
 plugins:
   - search
+
+

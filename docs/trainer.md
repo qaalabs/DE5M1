@@ -1,0 +1,38 @@
+# Trainer Notes
+
+## Day 1
+
+### Session 1
+
+- **Discussion**: Introductions
+
+### Session 2
+
+- [Database Design](day1/database-design.md)
+- [Trainer demo of create tables](day1/create-tables.md)
+- **Activity**: Learners design & create tables
+- [SQL Joins & Complex Queries](day1/writing-queries.md)
+
+### Session 3
+
+
+### Session 4
+
+
+---
+
+## Day 2
+
+### Session 1
+
+
+### Session 2
+
+
+### Session 3
+
+
+### Session 4
+
+
+---
