@@ -11,7 +11,9 @@ nav:
 
   - "Day 2 - Plan ~ Build ~ Run":
     - "Welcome": day2/welcome.md
-    - "Department's main challenge": day2/scenario-suggestions.md
+    - "Challenge investigation": day2/group-scenarios.md
+    - "Group: Business context": day2/business-context.md
+    - "Group: Architecture design": day2/architecture-design.md
 
   - Resources: resources.md
 

@@ -27,11 +27,15 @@
 
 - **Discussion**: Introductions
 - Setup: The TechMart Challenge
-- **Breakout**: Challenge investigation
-- **Report-Back**: [Department's main challenge](day2/scenario-suggestions.md)
+- **Breakout**: [Challenge investigation](day2/group-scenarios.md)
+- **Report-Back**: Department's main challenge
 
 ### Session 2
 
+- **Investigation**: Understanding your business context
+- **Investigation**: [Group: Business context](day2/business-context.md)
+- Architecture design
+- **Investigation**: [Group: Architecture design](day2/architecture-design.md)
 
 ### Session 3
 
