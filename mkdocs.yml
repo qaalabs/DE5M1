@@ -43,6 +43,7 @@ markdown_extensions:
   - def_list
   - footnotes
   - meta
+  - tables
   - toc:
       permalink: false
       toc_depth: 2
@@ -75,5 +76,6 @@ markdown_extensions:
 
 plugins:
   - search
+  - glightbox
 
 
