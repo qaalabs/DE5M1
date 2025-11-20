@@ -2,7 +2,7 @@
 
 > Now you understand the business problem it is time to design a data engineering solution!
 
-## Step 1: Data Architecture
+## ~ Data Architecture
 
 !!! success "Decide on your data storage"
 
@@ -12,7 +12,7 @@
 
 ---
 
-## Step 2: Data Quality Framework
+## ~ Data Quality Framework
 
 !!! success "Plan your approach to data quality"
 
@@ -23,7 +23,7 @@
 
 ---
 
-## Step 3: Processing Pipeline
+## ~ Processing Pipeline
 
 !!! success "Design how data flows through your system"
 
@@ -34,7 +34,7 @@
 
 ---
 
-## Step 4: Analytics & Output
+## ~ Analytics & Output
 
 !!! success "Plan your analytics approach"
 
