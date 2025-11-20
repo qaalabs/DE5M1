@@ -22,12 +22,15 @@
 ## Session 3
 
 - `13:30` Architecture design (10 mins)
-- `13:40` **Investigation**: [Group: Architecture design](../day1/architecture-design.md) (30 mins)
+- `13:40` **Investigation**: [Group: Architecture design](../day1/architecture-design.md) (40 mins)
+- `14:20` **Report-Back**: Architecture Design (20 mins)
 
 ## ☕ Afternoon Break
 
 ## Session 4
 
+- `15:00` TechMart Business Scenario (10 mins)
+- `15:10` TechMart Database Design (10 mins)
 
 ## Wrap up
 

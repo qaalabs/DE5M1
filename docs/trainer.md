@@ -19,9 +19,12 @@
 
 - Architecture design
 - **Investigation**: [Group: Architecture design](day1/architecture-design.md)
+- **Report-Back**: Architecture Design
 
 ### Session 4
 
+- TechMart Business Scenario
+- TechMart Database Design
 
 ---
 
