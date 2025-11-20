@@ -8,8 +8,6 @@ What worked for 50 orders per month no longer works for 500+ orders per month. S
 
 Your mission: Help TechMart design a proper database system that can scale with their business growth.
 
-You'll see their current system in the session...
-
 ---
 
 ## Company Background

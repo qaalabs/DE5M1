@@ -1,8 +1,8 @@
-# Architecture Design
+# Investigation: Architecture Design
 
 > Now you understand the business problem it is time to design a data engineering solution!
 
-## ~ Data Architecture
+## 1. Data Architecture
 
 !!! success "Decide on your data storage"
 
@@ -12,7 +12,7 @@
 
 ---
 
-## ~ Data Quality Framework
+## 2. Data Quality Framework
 
 !!! success "Plan your approach to data quality"
 
@@ -23,7 +23,7 @@
 
 ---
 
-## ~ Processing Pipeline
+## 3. Processing Pipeline
 
 !!! success "Design how data flows through your system"
 
@@ -34,7 +34,7 @@
 
 ---
 
-## ~ Analytics & Output
+## 4. Analytics & Output
 
 !!! success "Plan your analytics approach"
 

@@ -8,7 +8,7 @@
 
 **Collaborative design** (12 mins)
 
-- Use breakout rooms (3-4 people, 5 mins) - "Design the tables we need"
+- Use breakout rooms (3-4 people, 10 mins) - "Design the tables we need"
 - Bring back, use whiteboard/shared screen to build consensus
 - **Poll/annotation tools**: "What fields does Customer table need?"
 
