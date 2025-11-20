@@ -1,18 +1,38 @@
-# Session 3: SQL
+# TechMart Database design
 
-## Part 1: Database Design (20 mins) - Interactive Discussion
+## The Problem
 
-**Opening hook** (3 mins)
+TechMart's **Customer Orders Spreadsheet" spreadsheet looks like this:
+- https://qaalabs.github.io/DE5M1/day1/messy_spreadsheet.html
 
-- Share screen with messy spreadsheet - "TechMart's current system"
+## Major problems with this data:
 
-**Collaborative design** (12 mins)
+- **Data Duplication**: Customer details repeated for every order
+- **Inconsistent Formats**: Dates, categories, status values all different
+- **Multiple Products per Row**: Can't properly track individual items
+- **Missing Order IDs**: How do we track what belongs together?
+- **No Data Integrity**: Same customer with different emails/phones
+- **Hard to Query**: Try finding "all customers who bought gaming products"!
+- **Storage Waste**: Repeating the same customer info hundreds of times
+- **Update Nightmares**: Customer moves house = update 50+ rows!
 
-- Use breakout rooms (3-4 people, 10 mins) - "Design the tables we need"
-- Bring back, use whiteboard/shared screen to build consensus
-- **Poll/annotation tools**: "What fields does Customer table need?"
+---
 
-**Normalisation check** (5 mins)
+## Your task
 
-- Screen share the "one big table" approach, chat responses on why it's problematic
+*How can we store this data in a relational database?*
 
+### Step 1: Identify entities and relationships
+
+1. Identify and make a list of the entities.
+2. Using the list, make a list of entities and their relationships
+
+### Step 2: Identifying the tables, columns, and relationships
+
+1. Identify and make a list of the tables and columns that you think are needed
+2. Decide what linking tables are needed, if any.
+
+### Step
+- Identify and make a list of the tables and columns needed to create a Logical Diagram from your Conceptual one.
+2.	Decide what linking tables are needed, if any.
+3.	Draw these tables, columns, and relations as a diagram. (Use whatever tool you prefer or have available but use crows foot style notation. Use paper if no tool is available).

@@ -60,7 +60,7 @@ A proper database system that can:
 
 ## Your Mission
 
-As data engineers, you need to design and build a database solution that solves TechMart's problems. You'll start by understanding what tables and relationships are needed, then create a working database that can handle their business requirements efficiently.
+As data engineers, you need to design a database that solves TechMart's problems. You'll start by understanding what tables and relationships are needed, then later we will create a working database that can handle their business requirements efficiently.
 
 ## Key Business Questions to Answer
 
