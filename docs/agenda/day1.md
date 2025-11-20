@@ -1,4 +1,4 @@
-# Day 1 - Databases, Python, & ETL
+# Day 1 - Design
 
 ## Session 1
 

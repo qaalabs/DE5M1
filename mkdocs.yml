@@ -9,7 +9,7 @@ nav:
   - Agenda:
     - Day 1: agenda/day1.md
 
-  - "Day 1 - Databases, Python, & ETL":
+  - "Day 1 - Design":
     - "Challenge investigation": day1/group-scenarios.md
     - "Group: Business context": day1/business-context.md
     - "Group: Architecture design": day1/architecture-design.md

@@ -1,4 +1,4 @@
-# Day 2 - Plan ~ Build ~ Run
+# Day 2 - Build
 
 ## Session 1
 

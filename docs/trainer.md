@@ -1,6 +1,6 @@
 # Trainer Notes
 
-## Day 1 - Databases, Python, & ETL
+## Day 1 - Design
 
 ### Session 1
 
@@ -25,7 +25,7 @@
 
 ---
 
-## Day 2 - Plan ~ Build ~ Run
+## Day 2 - Build
 
 ### Session 1
 
