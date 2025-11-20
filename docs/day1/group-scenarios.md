@@ -7,7 +7,7 @@
 - Data sources: Website clicks, purchase history, customer profiles, reviews
 - Key questions: Customer lifetime value, churn prediction, recommendation engines
 
-## [Group B: Inventory & Supply Chain](scenario-brief-a.md)
+## [Group B: Inventory & Supply Chain](scenario-brief-b.md)
 
 **Challenge: "We're always out of popular items or stuck with dead stock - need better demand forecasting"**
 
@@ -41,3 +41,4 @@
 
 - Data sources: All company data, access logs, data lineage, privacy requirements
 - Key questions: Data quality, access controls, GDPR compliance, audit trails
+
