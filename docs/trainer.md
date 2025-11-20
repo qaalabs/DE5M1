@@ -17,7 +17,7 @@
 
 ### Session 3
 
-- Architecture design
+- [Architecture design](day1/architecture-design.md)
 - **Investigation**: [Group: Architecture design](day1/architecture-design.md)
 - **Report-Back**: Architecture Design
 
