@@ -13,7 +13,7 @@
     
     
       
-        <title>Group C: Marketing &amp; Campaigns Department - Module 1 - Fundamentals of Data Engineering</title>
+        <title>Group D: Financial Reporting Department - Module 1 - Fundamentals of Data Engineering</title>
       
     
     
@@ -65,7 +65,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#group-c-marketing-campaigns-department" class="md-skip">
+        <a href="#group-d-financial-reporting-department" class="md-skip">
           Skip to content
         </a>
       
@@ -101,7 +101,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Group C: Marketing &amp; Campaigns Department
+              Group D: Financial Reporting Department
             
           </span>
         </div>
@@ -259,12 +259,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agenda/day2/" class="md-nav__link">
+      <a href="../../agenda/day1/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Day 2
+    Day 1
     
   </span>
   
@@ -305,7 +305,7 @@
   
   
   <span class="md-ellipsis">
-    Day 2 - Plan ~ Build ~ Run
+    Day 1 - Databases, Python, &amp; ETL
     
   </span>
   
@@ -316,32 +316,9 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
-            Day 2 - Plan ~ Build ~ Run
+            Day 1 - Databases, Python, &amp; ETL
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../welcome.md" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Welcome
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
             
               
                 
@@ -457,46 +434,49 @@
 
 
 
-<h1 id="group-c-marketing-campaigns-department">Group C: Marketing &amp; Campaigns Department</h1>
+<h1 id="group-d-financial-reporting-department">Group D: Financial Reporting Department</h1>
 <blockquote>
-<p><strong>Your Challenge</strong>: Identify the biggest data challenge preventing this department from optimising their marketing spend and proving ROI.</p>
+<p><strong>Your Challenge</strong>: Identify the biggest data challenge preventing this department from achieving timely, accurate financial reporting.</p>
 </blockquote>
 <h2 id="current-business-situation">Current Business Situation</h2>
-<p>TechMart's Marketing team spends £2.1M annually across digital channels (Google Ads, Facebook, Instagram, email campaigns, influencer partnerships) but cannot accurately measure which investments actually drive profitable customers. They suspect 40% of their budget is wasted but don't know which 40%.</p>
+<p>TechMart's Finance team struggles with month-end closes that take 12 working days to complete (industry best practice: 3-5 days). The CFO lacks confidence in real-time financial data, making strategic decisions based on information that's often 6-8 weeks old. Auditors have raised concerns about data reconciliation processes.</p>
 <h2 id="current-data-landscape">Current Data Landscape</h2>
-<p><strong>Disconnected measurement across channels:</strong></p>
+<p><strong>Manual processes across fragmented systems:</strong></p>
 <ul>
-<li><strong>Google Ads data</strong> → Google Ads platform (clicks, impressions, costs)</li>
-<li><strong>Social media campaigns</strong> → Facebook Ads Manager + Instagram Analytics (engagement, reach, social conversions)</li>
-<li><strong>Email marketing</strong> → Mailchimp (opens, clicks, unsubscribes)</li>
-<li><strong>Website conversions</strong> → Google Analytics (goals, e-commerce tracking)</li>
-<li><strong>Customer acquisition</strong> → No unified tracking (can't connect ad click to long-term customer value)</li>
-<li><strong>Influencer campaigns</strong> → Manual tracking in spreadsheets (posts, engagement, estimated reach)</li>
+<li><strong>Sales transactions</strong> → E-commerce platform + POS systems (different formats, timing differences)</li>
+<li><strong>Expenses</strong> → Multiple credit cards + invoicing systems + petty cash (paper receipts)</li>
+<li><strong>Inventory valuation</strong> → Warehouse system + manual spreadsheet calculations</li>
+<li><strong>Payroll</strong> → HR system (different chart of accounts mapping)</li>
+<li><strong>Tax calculations</strong> → External accountant using exported data</li>
+<li><strong>Bank reconciliation</strong> → Manual process matching bank statements to internal records</li>
 </ul>
 <h2 id="key-stakeholders-their-needs">Key Stakeholders &amp; Their Needs</h2>
 <ul>
-<li><strong>Marketing Director</strong>: "I need to prove marketing ROI to justify budget increases"</li>
-<li><strong>Digital Marketing Manager</strong>: "I want to shift budget to the best-performing channels but can't identify them"</li>
-<li><strong>Content Team</strong>: "We create content but don't know what actually drives sales"</li>
-<li><strong>CEO</strong>: "Marketing is our biggest expense after staff - I need confidence it's working"</li>
+<li><strong>CFO</strong>: "I need accurate financial data within 3 days of month-end to make strategic decisions"</li>
+<li><strong>Financial Controller</strong>: "Reconciliation errors are consuming 60% of my team's time"</li>
+<li><strong>Tax Accountant</strong>: "I need clean, categorised transaction data to ensure compliance"</li>
+<li><strong>Auditors</strong>: "We need clear data lineage and controls to sign off on financial statements"</li>
+<li><strong>CEO</strong>: "I want daily P&amp;L visibility, not monthly surprises"</li>
 </ul>
 <h2 id="current-pain-points">Current Pain Points</h2>
 <ul>
-<li>Customer Acquisition Cost (CAC) varies from £12 to £67 depending on channel (but can't accurately track by channel)</li>
-<li>Attribution window confusion: Google Analytics shows different conversion numbers than ad platforms</li>
-<li>Email campaigns seem effective (high open rates) but unclear connection to actual sales</li>
-<li>Social media drives engagement but unclear revenue impact</li>
-<li>No way to calculate Customer Lifetime Value by acquisition source</li>
+<li>Month-end close takes 12 working days (target: 4 days)</li>
+<li>Reconciliation differences average £47K monthly (requiring investigation)</li>
+<li>Financial reporting accuracy issues discovered in 3 of last 6 months</li>
+<li>Manual data entry errors: approximately 180 per month</li>
+<li>Real-time P&amp;L unavailable (CEO gets monthly financial snapshot only)</li>
+<li>Audit preparation requires 240 person-hours quarterly</li>
 </ul>
 <h2 id="success-metrics">Success Metrics</h2>
 <ul>
-<li>Reduce overall Customer Acquisition Cost by 25%</li>
-<li>Identify and reallocate budget from bottom 3 performing channels</li>
-<li>Increase marketing attributed revenue by 35%</li>
-<li>Achieve unified customer journey tracking from first touch to purchase</li>
-<li>Improve campaign ROI measurement accuracy to within 5%</li>
+<li>Reduce month-end close to 4 working days</li>
+<li>Achieve 99.8% accuracy in financial data reconciliation</li>
+<li>Eliminate manual data entry errors through automation</li>
+<li>Provide daily P&amp;L reporting capability</li>
+<li>Reduce audit preparation time by 50%</li>
+<li>Real-time visibility into cash flow and key financial metrics</li>
 </ul>
-<p><strong>Your Challenge</strong>: Identify the biggest data challenge preventing this department from optimising their marketing spend and proving ROI.</p>
+<p><strong>Your Challenge</strong>: Identify the biggest data challenge preventing this department from achieving timely, accurate financial reporting.</p>
 
 
 

@@ -6,10 +6,6 @@
       
       
       
-        <link rel="prev" href="../group-scenarios/">
-      
-      
-        <link rel="next" href="../architecture-design/">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
@@ -17,7 +13,7 @@
     
     
       
-        <title>Group: Business context - Module 1 - Fundamentals of Data Engineering</title>
+        <title>Group B: Inventory &amp; Supply Chain Department - Module 1 - Fundamentals of Data Engineering</title>
       
     
     
@@ -69,7 +65,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#group-collaboration-phase" class="md-skip">
+        <a href="#group-b-inventory-supply-chain-department" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +101,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Group: Business context
+              Group B: Inventory &amp; Supply Chain Department
             
           </span>
         </div>
@@ -263,12 +259,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agenda/day2/" class="md-nav__link">
+      <a href="../../agenda/day1/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Day 2
+    Day 1
     
   </span>
   
@@ -290,20 +286,18 @@
       
   
   
-    
   
   
-  
     
     
     
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
@@ -311,7 +305,7 @@
   
   
   <span class="md-ellipsis">
-    Day 2 - Plan ~ Build ~ Run
+    Day 1 - Databases, Python, &amp; ETL
     
   </span>
   
@@ -319,35 +313,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
-            Day 2 - Plan ~ Build ~ Run
+            Day 1 - Databases, Python, &amp; ETL
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../welcome.md" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Welcome
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
             
               
                 
@@ -376,32 +347,10 @@
                 
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    Group: Business context
-    
-  </span>
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="../business-context/" class="md-nav__link">
         
   
   
@@ -412,35 +361,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#create-a-document-covering" class="md-nav__link">
-    <span class="md-ellipsis">
-      Create a document covering
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -514,33 +434,45 @@
 
 
 
-<h1 id="group-collaboration-phase">Group Collaboration Phase</h1>
+<h1 id="group-b-inventory-supply-chain-department">Group B: Inventory &amp; Supply Chain Department</h1>
 <blockquote>
-<p>Now combine your individual research to create a clear picture of what success looks like for your department.</p>
+<p><strong>Your Challenge</strong>: Identify the one biggest data challenge that prevents this department from achieving optimal inventory management.</p>
 </blockquote>
-<h2 id="create-a-document-covering">Create a document covering</h2>
-<h3 id="business-objectives">Business Objectives</h3>
+<h2 id="current-business-situation">Current Business Situation</h2>
+<p>TechMart's Inventory team faces a classic retail nightmare: they're constantly running out of popular items whilst being stuck with £2.8M worth of dead stock. The business loses an estimated £450K monthly due to stockouts and overstock situations.</p>
+<h2 id="current-data-landscape">Current Data Landscape</h2>
+<p><strong>Fragmented across multiple sources:</strong></p>
 <ul>
-<li>What specific business problem are we solving?</li>
-<li>How will we measure success?</li>
+<li><strong>Sales data</strong> → Point of sale system (daily sales, returns, seasonal trends)</li>
+<li><strong>Inventory levels</strong> → Warehouse Management System (current stock, locations, movements)</li>
+<li><strong>Supplier information</strong> → Excel spreadsheets (lead times, minimum orders, pricing)</li>
+<li><strong>Demand forecasts</strong> → Manual calculations in spreadsheets (buyer intuition + basic trends)</li>
+<li><strong>External factors</strong> → No integration (weather, competitors, market trends)</li>
 </ul>
-<h3 id="key-stakeholders-their-needs">Key Stakeholders &amp; Their Needs</h3>
+<h2 id="key-stakeholders-their-needs">Key Stakeholders &amp; Their Needs</h2>
 <ul>
-<li>Who are the people affected by this challenge?</li>
-<li>What does each stakeholder actually need to do their job better?</li>
-<li>What questions do they need answers to?</li>
+<li><strong>Inventory Manager</strong>: "I need to know what to order and when, but I'm working blind"</li>
+<li><strong>Warehouse Operations</strong>: "We need accurate stock levels in real-time to fulfill orders"</li>
+<li><strong>Procurement Director</strong>: "I want to optimise supplier relationships but don't have performance data"</li>
+<li><strong>Finance Director</strong>: "This dead stock is killing our cash flow"</li>
 </ul>
-<h3 id="data-requirements">Data Requirements</h3>
+<h2 id="current-pain-points">Current Pain Points</h2>
 <ul>
-<li>What data sources do we currently have?</li>
-<li>What data do we need but don't have?</li>
-<li>How fresh/accurate does the data need to be?</li>
+<li>15% of popular items out of stock at any given time</li>
+<li>Average stock turn rate: 4.2x annually (target: 6x)</li>
+<li>Supplier delivery accuracy: 72% (orders arrive on promised date)</li>
+<li>Emergency air freight costs: £45K monthly (rush orders for stockouts)</li>
+<li>Markdown losses on slow-moving stock: £180K quarterly</li>
 </ul>
-<h3 id="success-criteria">Success Criteria</h3>
+<h2 id="success-metrics">Success Metrics</h2>
 <ul>
-<li>How will we know our solution is working?</li>
-<li>What specific improvements will we see?</li>
+<li>Reduce stockouts to under 5%</li>
+<li>Improve inventory turn rate to 6x annually</li>
+<li>Decrease dead stock value by 40%</li>
+<li>Reduce emergency freight costs by 60%</li>
+<li>Increase supplier on-time delivery to 90%</li>
 </ul>
+<p><strong>Your Challenge</strong>: Identify the one biggest data challenge that prevents this department from achieving optimal inventory management.</p>
 
 
 

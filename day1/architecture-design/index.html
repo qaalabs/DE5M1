@@ -6,6 +6,10 @@
       
       
       
+        <link rel="prev" href="../business-context/">
+      
+      
+        <link rel="next" href="../../resources/">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
@@ -13,7 +17,7 @@
     
     
       
-        <title>Day 2: "Data Engineering Lifecycle Walkthrough" - Module 1 - Fundamentals of Data Engineering</title>
+        <title>Group: Architecture design - Module 1 - Fundamentals of Data Engineering</title>
       
     
     
@@ -65,7 +69,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#day-2-data-engineering-lifecycle-walkthrough" class="md-skip">
+        <a href="#architecture-design" class="md-skip">
           Skip to content
         </a>
       
@@ -101,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Day 2: "Data Engineering Lifecycle Walkthrough"
+              Group: Architecture design
             
           </span>
         </div>
@@ -259,12 +263,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agenda/day2/" class="md-nav__link">
+      <a href="../../agenda/day1/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Day 2
+    Day 1
     
   </span>
   
@@ -286,18 +290,20 @@
       
   
   
+    
   
   
+  
     
     
     
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
@@ -305,7 +311,7 @@
   
   
   <span class="md-ellipsis">
-    Day 2 - Plan ~ Build ~ Run
+    Day 1 - Databases, Python, &amp; ETL
     
   </span>
   
@@ -313,35 +319,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
-            Day 2 - Plan ~ Build ~ Run
+            Day 1 - Databases, Python, &amp; ETL
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../welcome.md" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Welcome
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
             
               
                 
@@ -393,10 +376,32 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="../architecture-design/" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Group: Architecture design
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
@@ -407,6 +412,62 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#step-1-data-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 1: Data Architecture
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-2-data-quality-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 2: Data Quality Framework
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-3-processing-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 3: Processing Pipeline
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-4-analytics-output" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 4: Analytics &amp; Output
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -457,191 +518,50 @@
 
 
 
-<h1 id="day-2-data-engineering-lifecycle-walkthrough">Day 2: "Data Engineering Lifecycle Walkthrough"</h1>
-<p><strong>Theme</strong>: From Raw Data to Business Value in One Day</p>
-<h2 id="pre-session-setup-920-930">Pre-Session Setup (9:20-9:30)</h2>
-<ul>
-<li>5 breakout rooms ready (Groups A-E, 3-4 people each)</li>
-<li>TechMart scenario materials loaded</li>
-<li>Shared documents for each group</li>
-</ul>
-<hr>
-<h2 id="session-1-setting-the-scene-930-1030">Session 1: Setting the Scene (9:30-10:30)</h2>
-<p><strong>60 minutes | Learning Type: Acquisition + Discussion</strong></p>
-<h3 id="welcome-introductions-930-1000">Welcome &amp; Introductions (9:30-10:00)</h3>
-<ul>
-<li>Quick roundtable: "One thing you learned yesterday that surprised you"</li>
-<li>Today's journey overview: "We're going to live through a complete data engineering project"</li>
-</ul>
-<h3 id="the-techmart-challenge-1000-1030">The TechMart Challenge (10:00-10:30)</h3>
-<p><strong>Scenario Launch</strong></p>
+<h1 id="architecture-design">Architecture Design</h1>
 <blockquote>
-<p>"TechMart's CEO was impressed with yesterday's database work. Now they want a complete data platform to compete with Amazon. You're the data engineering consultancy they've hired. Today, you'll take them from business problem to deployed solution."</p>
+<p>Now you understand the business problem it is time to design a data engineering solution!</p>
 </blockquote>
-<p><strong>Group Formation &amp; Initial Brief</strong> (15 mins in breakouts):</p>
-<p>Groups of 3-4, mixed abilities</p>
-<p>Each group gets a different TechMart department focus:</p>
+<h2 id="step-1-data-architecture">Step 1: Data Architecture</h2>
+<div class="admonition success">
+<p class="admonition-title">Decide on your data storage</p>
+</div>
 <ul>
-<li>Group A: Customer Analytics</li>
-<li>Group B: Inventory &amp; Supply Chain</li>
-<li>Group C: Marketing &amp; Campaigns</li>
-<li>Group D: Financial Reporting</li>
-<li>Group E: Operational Dashboards</li>
-<li>Group F: Data Governance &amp; Security</li>
-</ul>
-<p><strong>Learning Check</strong>: Each group reports back their department's main challenge (2 mins per group)</p>
-<hr>
-<h2 id="break-1030-1050">Break (10:30-10:50)</h2>
-<hr>
-<h2 id="session-2-plan-it-requirements-design-1050-1220">Session 2: PLAN IT - Requirements &amp; Design (10:50-12:20)</h2>
-<p><strong>90 minutes | Learning Type: Investigation + Collaboration + Practice</strong></p>
-<h3 id="stakeholder-discovery-1050-1130">Stakeholder Discovery (10:50-11:30)</h3>
-<p><strong>Activity: "What Does Success Look Like?"</strong></p>
-<p><strong>Individual Work</strong> (15 mins):</p>
-<ul>
-<li>Each person researches their department's typical data needs</li>
-<li>Use provided business scenarios and realistic data requirements</li>
-<li>Document: What questions need answering? What decisions need supporting?</li>
-</ul>
-<p><strong>Group Collaboration</strong> (25 mins in breakouts):</p>
-<p>Share individual findings</p>
-<p>Create a "Requirements Canvas": </p>
-<ul>
-<li>Business objectives</li>
-<li>Key stakeholders</li>
-<li>Data sources needed</li>
-<li>Success metrics</li>
-<li>Major risks/challenges</li>
-</ul>
-<h3 id="technical-planning-1130-1220">Technical Planning (11:30-12:20)</h3>
-<p><strong>Activity: "Architecture &amp; Approach"</strong></p>
-<p><strong>Group Design Session</strong> (40 mins in breakouts):
-Using Module 1 concepts, design your solution:</p>
-<ol>
-<li><strong>Data Architecture</strong> (10 mins):</li>
-<li>What data types will you work with? (structured/semi-structured/unstructured)</li>
-<li>Storage approach (relational, NoSQL, distributed?)</li>
-<li>
-<p>Data quality framework</p>
-</li>
-<li>
-<p><strong>Processing Pipeline</strong> (15 mins):</p>
-</li>
-<li>How will data flow through your system?</li>
-<li>What transformations are needed?</li>
-<li>
-<p>Batch vs real-time considerations</p>
-</li>
-<li>
-<p><strong>Analytics Strategy</strong> (10 mins):</p>
-</li>
-<li>Descriptive, predictive, or prescriptive analytics?</li>
-<li>
-<p>What tools and visualisations?</p>
-</li>
-<li>
-<p><strong>Risk &amp; Governance</strong> (5 mins):</p>
-</li>
-<li>Data security and privacy considerations</li>
-<li>Quality assurance approach</li>
-</ol>
-<p><strong>Gallery Walk</strong> (10 mins):</p>
-<ul>
-<li>Each group posts their architecture diagram</li>
-<li>Everyone walks around, asks questions, leaves feedback</li>
+<li><strong>Data types</strong>: What mix of structured/semi-structured/unstructured data will you work with?</li>
+<li><strong>Storage approach</strong>: Relational databases? NoSQL? Data warehouse? Distributed systems?</li>
+<li><strong>Data integration</strong>: How will you connect your scattered data sources?</li>
 </ul>
 <hr>
-<h2 id="lunch-break-1220-1320">Lunch Break (12:20-13:20)</h2>
-<hr>
-<h2 id="session-3-build-it-development-implementation-1320-1440">Session 3: BUILD IT - Development &amp; Implementation (13:20-14:40)</h2>
-<p><strong>80 minutes | Learning Type: Production + Practice</strong></p>
-<h3 id="rapid-prototyping-1320-1400">Rapid Prototyping (13:20-14:00)</h3>
-<p><strong>Activity: "Make It Real"</strong></p>
-<p><strong>Hands-on Building</strong> (40 mins in breakouts):
-Groups choose their level of technical implementation:</p>
-<p><strong>Option 1 - Technical Build</strong>: </p>
+<h2 id="step-2-data-quality-framework">Step 2: Data Quality Framework</h2>
+<div class="admonition success">
+<p class="admonition-title">Plan your approach to data quality</p>
+</div>
 <ul>
-<li>Create sample database schema</li>
-<li>Write basic ETL scripts</li>
-<li>Set up simple data pipeline</li>
-</ul>
-<p><strong>Option 2 - Design Build</strong>:</p>
-<ul>
-<li>Detailed wireframes and mockups</li>
-<li>Data flow diagrams</li>
-<li>Process documentation</li>
-</ul>
-<p><strong>Option 3 - Hybrid Approach</strong>:</p>
-<ul>
-<li>Key technical components (database design, key queries)</li>
-<li>Plus operational processes and documentation</li>
-</ul>
-<p><em>Note: All groups must address data quality, security, and testing approaches</em></p>
-<h3 id="testing-quality-assurance-1400-1440">Testing &amp; Quality Assurance (14:00-14:40)</h3>
-<p><strong>Activity: "Does It Work?"</strong></p>
-<p><strong>Quality Review</strong> (25 mins in breakouts):</p>
-<ul>
-<li>Test your solution against original requirements</li>
-<li>Identify potential data quality issues</li>
-<li>Document testing approach</li>
-<li>Plan for monitoring and maintenance</li>
-</ul>
-<p><strong>Peer Review Setup</strong> (15 mins):</p>
-<ul>
-<li>Prepare 3-minute presentations</li>
-<li>Focus: "Here's what we built and how we know it works"</li>
+<li><strong>Accuracy</strong>: How will you ensure data is correct?</li>
+<li><strong>Completeness</strong>: How will you handle missing data?</li>
+<li><strong>Consistency</strong>: How will you standardise data across sources?</li>
+<li><strong>Timeliness</strong>: How fresh does your data need to be?</li>
 </ul>
 <hr>
-<h2 id="break-1440-1500">Break (14:40-15:00)</h2>
-<hr>
-<h2 id="session-4-run-it-operations-value-delivery-1500-1555">Session 4: RUN IT - Operations &amp; Value Delivery (15:00-15:55)</h2>
-<p><strong>55 minutes | Learning Type: Discussion + Production</strong></p>
-<h3 id="deployment-operations-1500-1525">Deployment &amp; Operations (15:00-15:25)</h3>
-<p><strong>Activity: "Going Live"</strong></p>
-<p><strong>Operations Planning</strong> (25 mins in breakouts):</p>
+<h2 id="step-3-processing-pipeline">Step 3: Processing Pipeline</h2>
+<div class="admonition success">
+<p class="admonition-title">Design how data flows through your system</p>
+</div>
 <ul>
-<li>How would you deploy this solution?</li>
-<li>What monitoring is needed?</li>
-<li>How do you handle incidents and problems?</li>
-<li>What's your maintenance strategy?</li>
-<li>How do you measure success?</li>
-</ul>
-<h3 id="showcase-reflection-1525-1555">Showcase &amp; Reflection (15:25-15:55)</h3>
-<p><strong>Activity: "Presenting to TechMart's Board"</strong></p>
-<p><strong>Lightning Presentations</strong> (25 mins):</p>
-<ul>
-<li>Each group: 3 minutes presentation + 2 minutes Q&amp;A</li>
-<li>Focus: Business value delivered, technical approach, operational readiness</li>
-<li>Audience plays "TechMart executives" asking realistic business questions</li>
-</ul>
-<p><strong>Reflection Circle</strong> (5 mins):</p>
-<ul>
-<li>"What surprised you about the full data engineering lifecycle?"</li>
-<li>"Which part (Plan/Build/Run) interests you most for future learning?"</li>
+<li><strong>Extract</strong>: Where does data come from and how do you get it?</li>
+<li><strong>Transform</strong>: What changes/calculations are needed?</li>
+<li><strong>Load</strong>: Where does processed data go?</li>
+<li><strong>Batch vs Real-time</strong>: What processing approach fits your needs?</li>
 </ul>
 <hr>
-<h2 id="wrap-up-course-evaluation-1555-1600">Wrap-up &amp; Course Evaluation (15:55-16:00)</h2>
-<hr>
-<h2 id="materials-needed">Materials Needed</h2>
+<h2 id="step-4-analytics-output">Step 4: Analytics &amp; Output</h2>
+<div class="admonition success">
+<p class="admonition-title">Plan your analytics approach</p>
+</div>
 <ul>
-<li>TechMart scenario packs (different for each group)</li>
-<li>Requirements Canvas templates</li>
-<li>Architecture diagram templates</li>
-<li>Access to simple database/coding tools</li>
-<li>Shared documents for collaboration</li>
-</ul>
-<h2 id="assessment-integration">Assessment Integration</h2>
-<ul>
-<li>Groups create a "Day 2 Portfolio" that could feed into future module assessments</li>
-<li>Peer feedback forms for presentation skills</li>
-<li>Self-reflection on learning preferences for upcoming modules</li>
-</ul>
-<h2 id="virtual-delivery-considerations">Virtual Delivery Considerations</h2>
-<ul>
-<li>Pre-loaded breakout rooms with materials</li>
-<li>Shared whiteboards for visual collaboration</li>
-<li>Screen sharing for presentations</li>
-<li>Backup activities if technology fails</li>
+<li><strong>Descriptive analytics</strong>: What happened? (dashboards, reports)</li>
+<li><strong>Predictive analytics</strong>: What might happen? (forecasts, trends)</li>
+<li><strong>Prescriptive analytics</strong>: What should we do? (recommendations, alerts)</li>
 </ul>
 
 
