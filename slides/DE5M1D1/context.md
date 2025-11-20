@@ -4,7 +4,7 @@
 
 ### Activity: Understanding Your Business Context
 
-*You now know your department's biggest data challenge. Before jumping into technical solutions, you need to understand the business context deeper. Spend 15 minutes researching your specific situation.*
+*You now know your department's biggest data challenge. Before jumping into technical solutions, you need to understand the business context deeper. Spend 10 minutes researching your specific situation.*
 
 - Review your department brief again
 - Identify: Who are your key stakeholders and what do they really need?

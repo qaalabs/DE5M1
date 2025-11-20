@@ -1,4 +1,4 @@
-# Session 1 ~  SQL
+# Session 3 ~  SQL
 
 ## Part 2: Hands-on Creation (45 mins) - Guided Practice
 

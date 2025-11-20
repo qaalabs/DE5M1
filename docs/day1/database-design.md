@@ -1,4 +1,4 @@
-# Session 1: SQL
+# Session 3: SQL
 
 ## Part 1: Database Design (20 mins) - Interactive Discussion
 
