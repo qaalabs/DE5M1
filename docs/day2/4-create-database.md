@@ -2,11 +2,10 @@
 
 **Goal:** See the database design implemented in SQL and run queries
 
-## Part 1: Creating the Database (10 mins)
+## Part 1: Creating the Database
 
 ### What You'll See
 
-Your tutor will:
 1. Open SQL Server Management Studio (SSMS)
 2. Run the `database.sql` script
 3. Show the tables being created
@@ -143,7 +142,7 @@ ORDER BY TotalSpent DESC;
 
 ---
 
-## Key SQL Concepts (Brief Overview)
+## Key SQL Concepts
 
 ### SELECT Statement
 Gets data from tables
