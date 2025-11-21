@@ -3,11 +3,19 @@
 ## Session 1
 
 - `09:30` Welcome (10 mins)
+- `09:40` **Activity**: 1. Problem Discovery (10 mins)
+- `09:50` **Activity**: [2. Identify Entities](../day2/2-identify-entities.md) (10 mins)
+- `10:00` **Activity**: [3. Relationships and ERD](../day2/3-create-relationships.md) (20 mins)
+- `10:20` **Report-Back**: Show and Explain ERD (10 mins)
 
 ## ☕ Morning Break
 
 ## Session 2
 
+- `10:50` Get repo and open SSMS (10 mins)
+- `11:00` [SQL Demonstration](../day2/4-create-database.md) (30 mins)
+- `11:30` **Activity**: [Introduction to Python](../day2/python-introduction.md) (40 mins)
+- `12:10` Wrap-up the morning session (10 mins)
 
 ## 🥪🥤 Lunch Break
 
