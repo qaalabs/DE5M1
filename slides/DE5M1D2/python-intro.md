@@ -1,8 +1,8 @@
 ## <mark>Guided demo on Python basics</mark>
 
-**Opening the notebook**: `python_intro.ipynb`
+**Open the notebook**: `python_intro.ipynb`
 
-1. Jupyter Notebook Basics**
+1. Jupyter Notebook Basics
 2. Python Fundamentals
 3. Pandas Introduction
 4. Preview: Data Cleaning
