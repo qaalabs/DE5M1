@@ -11,7 +11,7 @@
 - **Setup**: Setup: The TechMart Challenge
 - **Activity**: [Challenge Investigation](day1/group-scenarios.md)
 - **Report-Back**: Department's Main Challenge
-- **Setup**: Understanding the Business Context
+- Understanding the Business Context
 - **Activity**: [Challenge Investigation](day1/business-context.md)
 - **Report-Back**: Business Context
 

@@ -13,7 +13,7 @@
 - `11:00` **Setup**: Setup: The TechMart Challenge (10 mins)
 - `11:10` **Activity**: [Challenge Investigation](../day1/group-scenarios.md) (20 mins)
 - `11:30` **Report-Back**: Department's Main Challenge (10 mins)
-- `11:40` **Setup**: Understanding the Business Context (10 mins)
+- `11:40` Understanding the Business Context (10 mins)
 - `11:50` **Activity**: [Challenge Investigation](../day1/business-context.md) (20 mins)
 - `12:10` **Report-Back**: Business Context (20 mins)
 
