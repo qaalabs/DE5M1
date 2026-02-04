@@ -1,8 +1,9 @@
-# TechMart Database design
+# TechMart Database Design
 
 ## The Problem
 
-TechMart's **Customer Orders Spreadsheet" spreadsheet looks like this:
+TechMart's **Customer Orders Spreadsheet** spreadsheet looks like this:
+
 - https://qaalabs.github.io/DE5M1/day1/messy_spreadsheet.html
 
 ## Major problems with this data:
@@ -20,7 +21,7 @@ TechMart's **Customer Orders Spreadsheet" spreadsheet looks like this:
 
 ## Your task
 
-*How can we store this data in a relational database?*
+Answer the question: *How can we store this data in a relational database?*
 
 ### Step 1: Identify entities and relationships
 
@@ -32,7 +33,14 @@ TechMart's **Customer Orders Spreadsheet" spreadsheet looks like this:
 1. Identify and make a list of the tables and columns that you think are needed
 2. Decide what linking tables are needed, if any.
 
-### Step
-- Identify and make a list of the tables and columns needed to create a Logical Diagram from your Conceptual one.
-2.	Decide what linking tables are needed, if any.
-3.	Draw these tables, columns, and relations as a diagram. (Use whatever tool you prefer or have available but use crows foot style notation. Use paper if no tool is available).
+### Step 3: Create a diagram
+
+1. Identify and make a list of the tables and columns needed to create a Logical Diagram from your Conceptual one.
+2. Decide what linking tables are needed, if any.
+3. Draw these tables, columns, and relations as a diagram.
+
+!!! note 
+    - Use whatever tool you prefer or have available
+    - Ideally use crows foot style notation
+    - Use paper if no tool is available
+
