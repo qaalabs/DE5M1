@@ -9,11 +9,10 @@ nav = [
     {"Day 2" = "agenda/day2.md"},
   ]},
   {"Day 1 - Design" = [
-    {"Group ~ Challenge Investigation" = "day1/group-scenarios.md"},
-    {"Group ~ Business context" = "day1/business-context.md"},
-    {"Group ~ Architecture Design" = "day1/architecture-design.md"},
+    {"Challenge Investigation" = "day1/group-scenarios.md"},
+    {"Architecture Design" = "day1/architecture-design.md"},
     {"TechMart Business Scenario" = "day1/techmart-scenario.md"},
-    {"Group ~ Design a Database" = "day1/database-design.md"},
+    {"Design a Database" = "day1/database-design.md"},
   ]},
   {"Day 2 - Build" = [
     {"2. Identify Entities" = "day2/2-identify-entities.md"},

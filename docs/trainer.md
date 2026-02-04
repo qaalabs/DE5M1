@@ -4,27 +4,25 @@
 
 ### Session 1
 
-- **Discussion**: Introductions
+- Introductions
 
 ### Session 2
 
-- Setup: The TechMart Challenge
-- **Breakout**: [Group ~ Challenge Investigation](day1/group-scenarios.md)
-- **Report-Back**: Department's main challenge
-- **Investigation**: Understanding the Business Context
-- **Investigation**: [Group ~ Business context](day1/business-context.md)
+- **Setup**: Setup: The TechMart Challenge
+- **Activity**: [Challenge Investigation](day1/group-scenarios.md)
+- **Report-Back**: Department's Main Challenge
+- **Setup**: Understanding the Business Context
+- **Activity**: [Challenge Investigation](day1/business-context.md)
 - **Report-Back**: Business Context
 
 ### Session 3
 
-- [Architecture design](day1/architecture-design.md)
-- **Investigation**: [Group ~ Architecture Design](day1/architecture-design.md)
-- **Report-Back**: Architecture Design
+- **Setup**: [Architecture Design](day1/architecture-design.md)
 
 ### Session 4
 
-- [TechMart Business Scenario](day1/techmart-scenario.md)
-- **Activity**: [Group ~ Design a Database](day1/database-design.md)
+- **Setup**: [TechMart Business Scenario](day1/techmart-scenario.md)
+- **Activity**: [Design a Database](day1/database-design.md)
 - **Report-Back**: TechMart Database Design
 
 ---
