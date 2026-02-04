@@ -1,0 +1,68 @@
+[project]
+site_name = "Module 1 - Fundamentals of Data Engineering"
+dev_addr = "0.0.0.0:8000"
+
+nav = [
+  {"Overview" = "index.md"},
+  {"Agenda" = [
+    {"Day 1" = "agenda/day1.md"},
+    {"Day 2" = "agenda/day2.md"},
+  ]},
+  {"Day 1 - Design" = [
+    {"Group ~ Challenge Investigation" = "day1/group-scenarios.md"},
+    {"Group ~ Business context" = "day1/business-context.md"},
+    {"Group ~ Architecture Design" = "day1/architecture-design.md"},
+    {"TechMart Business Scenario" = "day1/techmart-scenario.md"},
+    {"Group ~ Design a Database" = "day1/database-design.md"},
+  ]},
+  {"Day 2 - Build" = [
+    {"2. Identify Entities" = "day2/2-identify-entities.md"},
+    {"3. Relationships and ERD" = "day2/3-create-relationships.md"},
+    {"SQL Demonstration" = "day2/4-create-database.md"},
+    {"Introduction to Python" = "day2/python-introduction.md"},
+  ]},
+  {"Resources" = "resources.md"},
+]
+
+
+[project.theme]
+variant = "classic"
+
+features = [
+  "announce.dismiss",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "toc.integrate",
+
+  #"content.action.edit",
+  #"content.action.view",
+  #"header.autohide",
+  #"navigation.expand",
+  #"navigation.footer",
+  #"navigation.instant",
+  #"navigation.instant.prefetch",
+  #"navigation.instant.progress",
+  #"navigation.path",
+  #"navigation.sections",
+  #"navigation.tabs",
+  #"navigation.tabs.sticky",
+  #"navigation.top",
+  #"navigation.tracking",
+  #"search.highlight",
+  #"toc.follow",
+]
+    
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+    
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+    
+[project.theme.icon]
+logo = "material/database"
+    

@@ -2,7 +2,7 @@
 
 ## Session 1
 
-- `09:30` Welcome (10 mins)
+- `09:30` Welcome to Day 1 of DE5 Module 1 (10 mins)
 - `09:40` VM Setup & Welcome (20 mins)
 - `10:00` **Discussion**: Introductions (40 mins)
 
@@ -33,5 +33,5 @@
 - `15:10` **Activity**: [Group ~ Design a Database](../day1/database-design.md) (30 mins)
 - `15:40` **Report-Back**: TechMart Database Design (10 mins)
 
-## Wrap up
+## 🎁 Wrap
 

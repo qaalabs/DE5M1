@@ -2,7 +2,7 @@
 
 ## Session 1
 
-- `09:30` Welcome (10 mins)
+- `09:30` Welcome to Day 2 of DE5 Module 1 (10 mins)
 - `09:40` **Activity**: 1. Problem Discovery (10 mins)
 - `09:50` **Activity**: [2. Identify Entities](../day2/2-identify-entities.md) (10 mins)
 - `10:00` **Activity**: [3. Relationships and ERD](../day2/3-create-relationships.md) (20 mins)
@@ -28,5 +28,5 @@
 
 - `15:40` 💯 Evaluation (10 mins)
 
-## Wrap up
+## 🎁 Wrap
 
