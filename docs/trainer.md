@@ -12,7 +12,7 @@
 - **Activity**: [Challenge Investigation](day1/group-scenarios.md)
 - **Report-Back**: Department's Main Challenge
 - Understanding the Business Context
-- **Activity**: [Challenge Investigation](day1/business-context.md)
+- **Activity**: [Understand the Business Context](day1/business-context.md)
 - **Report-Back**: Business Context
 
 ### Session 3
@@ -21,9 +21,8 @@
 
 ### Session 4
 
-- **Setup**: [TechMart Business Scenario](day1/techmart-scenario.md)
-- **Activity**: [Design a Database](day1/database-design.md)
-- **Report-Back**: TechMart Database Design
+- [TechMart Business Scenario](day1/techmart-scenario.md)
+- **Activity**: [TechMart Database Design](day1/database-design.md)
 
 ---
 

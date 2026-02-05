@@ -12,9 +12,10 @@ nav:
 
   - "Day 1 - Design":
     - "Challenge Investigation": day1/group-scenarios.md
+    - "Understand the Business Context": day1/business-context.md
     - "Architecture Design": day1/architecture-design.md
     - "TechMart Business Scenario": day1/techmart-scenario.md
-    - "Design a Database": day1/database-design.md
+    - "TechMart Database Design": day1/database-design.md
 
   - "Day 2 - Build":
     - "2. Identify Entities": day2/2-identify-entities.md

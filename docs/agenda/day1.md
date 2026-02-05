@@ -14,7 +14,7 @@
 - `11:10` **Activity**: [Challenge Investigation](../day1/group-scenarios.md) (20 mins)
 - `11:30` **Report-Back**: Department's Main Challenge (10 mins)
 - `11:40` Understanding the Business Context (10 mins)
-- `11:50` **Activity**: [Challenge Investigation](../day1/business-context.md) (20 mins)
+- `11:50` **Activity**: [Understand the Business Context](../day1/business-context.md) (20 mins)
 - `12:10` **Report-Back**: Business Context (20 mins)
 
 ## 🥪🥤 Lunch Break
@@ -29,8 +29,8 @@
 
 ## Session 4
 
-- `15:00` **Setup**: [TechMart Business Scenario](../day1/techmart-scenario.md) (10 mins)
-- `15:10` **Activity**: [Design a Database](../day1/database-design.md) (30 mins)
+- `15:00` [TechMart Business Scenario](../day1/techmart-scenario.md) (10 mins)
+- `15:10` **Activity**: [TechMart Database Design](../day1/database-design.md) (30 mins)
 - `15:40` **Report-Back**: TechMart Database Design (10 mins)
 
 ## 🎁 Wrap
