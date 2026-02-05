@@ -8,11 +8,11 @@
 
 ### Session 2
 
-- The TechMart Challenge
-- **Activity**: [Challenge Investigation](day1/group-scenarios.md)
+- [The TechMart Challenge](day1/group-scenarios.md)
+- **Activity**: Challenge Investigation
 - **Report-Back**: Department's Main Challenge
-- Understanding the Business Context
-- **Activity**: [Understand the Business Context](day1/business-context.md)
+- [Understanding the Business Context](day1/business-context.md)
+- **Activity**: Understand the Business Context
 - **Report-Back**: Business Context
 
 ### Session 3
@@ -22,7 +22,7 @@
 ### Session 4
 
 - [TechMart Business Scenario](day1/techmart-scenario.md)
-- **Activity**: [TechMart Database Design](day1/database-design.md)
+- **Activity**: TechMart Database Design
 
 ---
 
