@@ -8,7 +8,7 @@
 
 ### Session 2
 
-- **Setup**: Setup: The TechMart Challenge
+- The TechMart Challenge
 - **Activity**: [Challenge Investigation](day1/group-scenarios.md)
 - **Report-Back**: Department's Main Challenge
 - Understanding the Business Context
@@ -17,7 +17,7 @@
 
 ### Session 3
 
-- **Setup**: [Architecture Design](day1/architecture-design.md)
+- [Architecture Design](day1/architecture-design.md)
 
 ### Session 4
 

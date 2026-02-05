@@ -10,7 +10,7 @@
 
 ## Session 2
 
-- `11:00` **Setup**: Setup: The TechMart Challenge (10 mins)
+- `11:00` The TechMart Challenge (10 mins)
 - `11:10` **Activity**: [Challenge Investigation](../day1/group-scenarios.md) (20 mins)
 - `11:30` **Report-Back**: Department's Main Challenge (10 mins)
 - `11:40` Understanding the Business Context (10 mins)
@@ -21,7 +21,7 @@
 
 ## Session 3
 
-- `13:30` **Setup**: Architecture Design (10 mins)
+- `13:30` Architecture Design (10 mins)
 - `13:40` **Activity**: [Architecture Design](../day1/architecture-design.md) (40 mins)
 - `14:20` **Report-Back**: Architecture Design (20 mins)
 
