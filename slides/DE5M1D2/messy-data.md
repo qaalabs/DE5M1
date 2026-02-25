@@ -1,12 +1,12 @@
-## Activity 1: Problem Discovery
+## Chat Activity: Problem Discovery
 
-Share screen with messy data as well as giving them the link in the chat
+Share screen with messy data CSV as well as giving them the link in the chat
 
 Here is the link to the TechMart Customer Orders Spreadsheet: 
 https://qaalabs.github.io/DE5M1/day2/techmart_messy_data.csv
 
 1. Open the CSV: `techmart_messy_data.csv` 
-2. Look at the data for a couple of minutes
+2. Look at the data for a couple of minutes - this is the same data from yesterday
 3. In the chat, write: **What data problems do you see?**
 
 ### What to Look For
@@ -15,3 +15,4 @@ https://qaalabs.github.io/DE5M1/day2/techmart_messy_data.csv
 - Multiple values in single cells
 - Missing data
 - Mixed data formats
+
