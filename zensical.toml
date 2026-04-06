@@ -11,6 +11,7 @@ nav = [
   {"Day 1 - Design" = [
     {"The TechMart Challenge" = "day1/group-scenarios.md"},
     {"Understanding the Business Context" = "day1/business-context.md"},
+    {"Architecture Design" = "day1/architecture-design.md"},
     {"TechMart Business Scenario" = "day1/techmart-scenario.md"},
   ]},
   {"Day 2 - Build" = [

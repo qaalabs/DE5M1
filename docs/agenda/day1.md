@@ -4,7 +4,8 @@
 
 - `09:30` Welcome to Day 1 of DE5 Module 1 (10 mins)
 - `09:40` VM Setup (20 mins)
-- `10:00` Introductions (40 mins)
+- `10:00` **Demo**: Explain the different VM options (10 mins)
+- `10:10` Introductions (30 mins)
 
 ## ☕ Morning Break
 
@@ -21,7 +22,7 @@
 
 ## Session 3
 
-- `13:30` Architecture Design (10 mins)
+- `13:30` [Architecture Design](../day1/architecture-design.md) (10 mins)
 - `13:40` **Activity**: Architecture Design (40 mins)
 - `14:20` **Report-Back**: Architecture Design (20 mins)
 

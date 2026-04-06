@@ -4,6 +4,7 @@
 
 ### Session 1
 
+- **Demo**: Explain the different VM options
 - Introductions
 
 ### Session 2
