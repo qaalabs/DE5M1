@@ -22,6 +22,7 @@
 
 ### Session 4
 
+- **Demo**: [Show the tool: dbdiagrams.io](resources.md)
 - [TechMart Business Scenario](day1/techmart-scenario.md)
 - **Activity**: TechMart Database Design
 
