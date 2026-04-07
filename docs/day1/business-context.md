@@ -2,7 +2,7 @@
 
 > Now combine your individual research to create a clear picture of what success looks like for your department.
 
-## Create a document covering
+## Create some notes covering:
 
 ### Business Objectives
 
