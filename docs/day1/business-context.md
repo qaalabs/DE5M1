@@ -1,27 +1,29 @@
-# Group Collaboration Phase
+# Business Content for your Scenario
 
-> Now combine your individual research to create a clear picture of what success looks like for your department.
+<mark>Create some notes covering:</mark>
 
-## Create some notes covering:
-
-### Business Objectives
+## Business Objectives
 
 - What specific business problem are we solving?
 - How will we measure success?
 
-### Key Stakeholders & Their Needs
+## Key Stakeholders & Their Needs
 
 - Who are the people affected by this challenge?
 - What does each stakeholder actually need to do their job better?
 - What questions do they need answers to?
 
-### Data Requirements
+## Data Requirements
 
 - What data sources do we currently have?
 - What data do we need but don't have?
 - How fresh/accurate does the data need to be?
 
-### Success Criteria
+## Success Criteria
 
 - How will we know our solution is working?
 - What specific improvements will we see?
+
+---
+
+> In groups, combine your individual research to create a clear picture of what success looks like for your department.
