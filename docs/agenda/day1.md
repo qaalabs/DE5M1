@@ -3,8 +3,8 @@
 ## Session 1
 
 - `09:30` Welcome to Day 1 of DE5 Module 1 (10 mins)
-- `09:40` VM Setup (20 mins)
-- `10:00` **Demo**: Explain the different VM options (10 mins)
+- `09:40` **Demo**: Explain the different VM options (10 mins)
+- `09:50` VM Setup (20 mins)
 - `10:10` Introductions (30 mins)
 
 ## ☕ Morning Break
