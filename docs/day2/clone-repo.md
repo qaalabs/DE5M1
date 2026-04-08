@@ -1,6 +1,6 @@
 # Clone Repo
 
-## In your Virtual Machine:
+### In your Virtual Machine:
 
 Open the Windows program: **Terminal**
 
