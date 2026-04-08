@@ -5,11 +5,14 @@ Share screen with messy data CSV as well as giving them the link in the chat
 Here is the link to the TechMart Customer Orders Spreadsheet: 
 https://qaalabs.github.io/DE5M1/day2/techmart_messy_data.csv
 
+### Task
+
 1. Open the CSV: `techmart_messy_data.csv` 
-2. Look at the data for a couple of minutes - this is the same data from yesterday
+2. Look at the data for a couple of minutes
 3. In the chat, write: **What data problems do you see?**
 
-### What to Look For
+**What to Look For**
+
 - Duplicate information
 - Inconsistent naming or formatting
 - Multiple values in single cells
