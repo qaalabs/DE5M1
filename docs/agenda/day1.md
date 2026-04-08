@@ -30,7 +30,7 @@
 
 ## Session 4
 
-- `15:00` **Demo**: [Show the tool: dbdiagrams.io](../resources.md) (10 mins)
+- `15:00` **Demo**: Show the tool: dbdiagrams.io (10 mins)
 - `15:10` [TechMart Business Scenario](../day1/techmart-scenario.md) (10 mins)
 - `15:20` **Activity**: TechMart Database Design (20 mins)
 - `15:40` **Report-Back**: TechMart Database Design (10 mins)
