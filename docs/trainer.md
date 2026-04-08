@@ -49,6 +49,6 @@
 
 ### Session 4
 
-- [Cloud Infrastructure Investigation](day2.infrastructure.md)
+- [Cloud Infrastructure Investigation](day2/infrastructure.md)
 
 ---

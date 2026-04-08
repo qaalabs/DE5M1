@@ -27,7 +27,7 @@
 
 ## Session 4
 
-- `14:50` [Cloud Infrastructure Investigation](../day2.infrastructure.md) (50 mins)
+- `14:50` [Cloud Infrastructure Investigation](../day2/infrastructure.md) (50 mins)
 - `15:40` 💯 Evaluation (10 mins)
 
 ## 🎁 Wrap
