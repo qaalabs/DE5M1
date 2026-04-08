@@ -21,7 +21,7 @@
 
 ## Session 3
 
-- `13:20`  (70 mins)
+- `13:20` Data Cleaning with Python (70 mins)
 
 ## ☕ Afternoon Break
 

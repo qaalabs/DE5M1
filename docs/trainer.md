@@ -46,6 +46,7 @@
 
 ### Session 3
 
+- Data Cleaning with Python
 
 ### Session 4
 
