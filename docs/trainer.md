@@ -39,7 +39,7 @@
 
 ### Session 2
 
-- Get repo and open SSMS
+- [Get repo and open SSMS](day2/clone-repo.md)
 - [SQL Demonstration](day2/4-create-database.md)
 - **Activity**: [Introduction to Python](day2/python-introduction.md)
 - Wrap-up the morning session

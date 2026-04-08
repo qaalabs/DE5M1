@@ -19,6 +19,7 @@ nav:
   - "Day 2 - Build":
     - "2. Identify Entities": day2/2-identify-entities.md
     - "3. Relationships and ERD": day2/3-create-relationships.md
+    - "Get repo and open SSMS": day2/clone-repo.md
     - "SQL Demonstration": day2/4-create-database.md
     - "Introduction to Python": day2/python-introduction.md
 

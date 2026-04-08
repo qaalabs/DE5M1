@@ -12,7 +12,7 @@
 
 ## Session 2
 
-- `10:50` Get repo and open SSMS (10 mins)
+- `10:50` [Get repo and open SSMS](../day2/clone-repo.md) (10 mins)
 - `11:00` [SQL Demonstration](../day2/4-create-database.md) (30 mins)
 - `11:30` **Activity**: [Introduction to Python](../day2/python-introduction.md) (40 mins)
 - `12:10` Wrap-up the morning session (10 mins)
