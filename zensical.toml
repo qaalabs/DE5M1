@@ -20,6 +20,7 @@ nav = [
     {"Get repo and open SSMS" = "day2/clone-repo.md"},
     {"SQL Demonstration" = "day2/4-create-database.md"},
     {"Introduction to Python" = "day2/python-introduction.md"},
+    {"Cloud Infrastructure Investigation" = "day2.infrastructure.md"},
   ]},
   {"Resources" = "resources.md"},
 ]
