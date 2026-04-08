@@ -51,7 +51,7 @@ Be ready to share with the class (2-3 minutes):
 
 ---
 
-## Group 1: Cloud Native Solutions
+## Group A: Cloud Native Solutions
 
 ### Your Focus
 Companies that run **everything** in the cloud - no on-premise infrastructure.
@@ -88,7 +88,7 @@ Companies that run **everything** in the cloud - no on-premise infrastructure.
 
 ---
 
-## Group 2: On-Premise Solutions
+## Group B: On-Premise Solutions
 
 ### Your Focus
 Companies that run infrastructure **in their own data centres** - servers they own and manage.
@@ -125,7 +125,7 @@ Companies that run infrastructure **in their own data centres** - servers they o
 
 ---
 
-## Group 3: Hybrid Cloud
+## Group C: Hybrid Cloud
 
 ### Your Focus
 Companies that use **both** cloud and on-premise - a mixed approach.
@@ -161,7 +161,7 @@ Companies that use **both** cloud and on-premise - a mixed approach.
 
 ---
 
-## Group 4: Cost & Scalability
+## Group D: Cost & Scalability
 
 ### Your Focus
 **Comparing** the three approaches on cost and ability to grow.

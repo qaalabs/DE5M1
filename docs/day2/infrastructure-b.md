@@ -1,6 +1,6 @@
 # Session 4: Cloud Infrastructure Investigation
 
-## Group 2: On-Premise Solutions
+## Group B: On-Premise Solutions
 
 ### Your Focus
 Companies that run infrastructure **in their own data centres** - servers they own and manage.

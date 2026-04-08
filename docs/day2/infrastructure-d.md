@@ -1,6 +1,6 @@
 # Session 4: Cloud Infrastructure Investigation
 
-## Group 4: Cost & Scalability
+## Group D: Cost & Scalability
 
 ### Your Focus
 **Comparing** the three approaches on cost and ability to grow.

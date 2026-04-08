@@ -1,6 +1,6 @@
 # Session 4: Cloud Infrastructure Investigation
 
-## Group 1: Cloud Native Solutions
+## Group A: Cloud Native Solutions
 
 ### Your Focus
 Companies that run **everything** in the cloud - no on-premise infrastructure.

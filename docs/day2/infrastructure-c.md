@@ -1,6 +1,6 @@
 # Session 4: Cloud Infrastructure Investigation
 
-## Group 3: Hybrid Cloud
+## Group C: Hybrid Cloud
 
 ### Your Focus
 Companies that use **both** cloud and on-premise - a mixed approach.
