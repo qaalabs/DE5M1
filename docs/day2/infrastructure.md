@@ -33,12 +33,12 @@ For your assigned infrastructure model, find out:
 
 ### How to Research
 
-- Use search engines (Google, Bing)
-- Look for:
-  - Vendor websites (Microsoft Azure, AWS, Google Cloud)
-  - Tech blogs and articles
-  - Comparison articles
-  - Case studies
+Use search engines (Google, Bing). Look for:
+
+- Vendor websites (Microsoft Azure, AWS, Google Cloud)
+- Tech blogs and articles
+- Comparison articles
+- Case studies
 
 ### What to Prepare
 
@@ -59,20 +59,24 @@ Companies that run **everything** in the cloud - no on-premise infrastructure.
 ### Key Questions to Answer
 
 **What does "cloud native" mean?**
+
 - What's the definition?
 - What does it look like in practice?
 
 **Examples of cloud native platforms:**
+
 - Microsoft Azure (Data Factory, Synapse, Databricks)
 - AWS (Glue, Redshift, S3)
 - Google Cloud (BigQuery, Dataflow)
 
 **When do companies go fully cloud?**
+
 - Startups?
 - Rapid growth companies?
 - Global operations?
 
 **Pros and Cons:**
+
 - What are the benefits?
 - What are the challenges or risks?
 
@@ -92,20 +96,24 @@ Companies that run infrastructure **in their own data centres** - servers they o
 ### Key Questions to Answer
 
 **What does "on-premise" mean?**
+
 - What infrastructure do they own?
 - Where is it located?
 
 **Examples of on-premise tools:**
+
 - SQL Server (installed locally)
 - Self-hosted databases
 - Company-owned servers and storage
 
 **When do companies stay on-premise?**
+
 - Regulated industries (banking, healthcare)?
 - Security/compliance requirements?
 - Legacy systems?
 
 **Pros and Cons:**
+
 - What are the benefits?
 - What are the challenges or risks?
 
@@ -125,19 +133,23 @@ Companies that use **both** cloud and on-premise - a mixed approach.
 ### Key Questions to Answer
 
 **What's a hybrid approach?**
+
 - How do cloud and on-premise work together?
 - What stays where?
 
 **Real examples of hybrid setups:**
+
 - Which companies use hybrid?
 - How do they split their infrastructure?
 
 **When do companies use hybrid?**
+
 - Transitioning to cloud?
 - Specific data must stay on-premise?
 - Best of both worlds?
 
 **Pros and Cons:**
+
 - What are the benefits?
 - What are the challenges or risks?
 
@@ -157,25 +169,30 @@ Companies that use **both** cloud and on-premise - a mixed approach.
 ### Key Questions to Answer
 
 **Cost Comparison:**
+
 - Cloud: What do you pay for? (Pay-as-you-go?)
 - On-Premise: What are upfront costs? Ongoing costs?
 - Hybrid: How does cost compare?
 
 **Scalability - Which grows easier?**
+
 - Need more storage: Which is easiest?
 - Need more computing power: Which is fastest?
 - Global expansion: Which works best?
 
 **Long-term Considerations:**
+
 - Which is cheapest over 5 years?
 - Which handles unexpected growth best?
 - Which is most flexible for future changes?
 
 **Pros and Cons:**
+
 - When is each approach most cost-effective?
 - What are the hidden costs?
 
 ### Helpful Search Terms
+
 - "Cloud vs on-premise cost comparison"
 - "Cloud scalability benefits"
 - "TCO cloud vs on-premise" (TCO = Total Cost of Ownership)
@@ -189,19 +206,23 @@ Companies that use **both** cloud and on-premise - a mixed approach.
 
 ### What to Share
 
-1. **Quick definition** (30 seconds)
-   - Explain your infrastructure model in simple terms
+**Quick definition** (30 seconds)
 
-2. **Key advantages** (60 seconds)
-   - Share 2-3 main benefits
-   - Use real examples if you found them
+- Explain your infrastructure model in simple terms
 
-3. **Key challenges** (60 seconds)
-   - Share 2-3 main disadvantages or risks
-   - Be honest about the trade-offs
+**Key advantages** (60 seconds)
 
-4. **Real-world example** (30 seconds)
-   - One company or scenario that uses this approach
+- Share 2-3 main benefits
+- Use real examples if you found them
+
+**Key challenges** (60 seconds)
+
+- Share 2-3 main disadvantages or risks
+- Be honest about the trade-offs
+
+**Real-world example** (30 seconds)
+
+- One company or scenario that uses this approach
 
 ### Tips for Presenting
 
