@@ -4,27 +4,30 @@
 
 ### Session 1
 
-- **Demo**: Explain the different VM options
-- Introductions
+- `09:40` **Demo**: Explain the different VM options (10 mins)
+- `10:10` Introductions (30 mins)
 
 ### Session 2
 
-- [The TechMart Challenge](day1/group-scenarios.md)
-- **Activity**: Challenge Investigation
-- **Report-Back**: Department's Main Challenge
-- [Understanding the Business Context](day1/business-context.md)
-- **Activity**: Understand the Business Context
-- **Report-Back**: Business Context
+- `11:00` **Breakout**: [The TechMart Challenge](day1/group-scenarios.md) (10 mins)
+- `11:10` **Activity**: Challenge Investigation (20 mins)
+- `11:30` **Report-Back**: Department's Main Challenge (10 mins)
+- `11:40` **Breakout**: [Understanding the Business Context](day1/business-context.md) (10 mins)
+- `11:50` **Activity**: Understand the Business Context (20 mins)
+- `12:10` **Report-Back**: Business Context (20 mins)
 
 ### Session 3
 
-- [Architecture Design](day1/architecture-design.md)
+- `13:30` **Breakout**: [Architecture Design](day1/architecture-design.md) (10 mins)
+- `13:40` **Activity**: Architecture Design (40 mins)
+- `14:20` **Report-Back**: Architecture Design (20 mins)
 
 ### Session 4
 
-- **Demo**: Show the tool: dbdiagrams.io
-- [TechMart Business Scenario](day1/techmart-scenario.md)
-- **Activity**: TechMart Database Design
+- `15:00` **Demo**: Show the tool: dbdiagrams.io (10 mins)
+- `15:10` [TechMart Business Scenario](day1/techmart-scenario.md) (10 mins)
+- `15:20` **Activity**: TechMart Database Design (20 mins)
+- `15:40` **Report-Back**: [TechMart Database Design](day1/database-dbio.md) (10 mins)
 
 ---
 
@@ -32,24 +35,24 @@
 
 ### Session 1
 
-- **Activity**: [1. Problem Discovery](day2/1-messy-data.md)
-- **Activity**: [2. Identify Entities](day2/2-identify-entities.md)
-- **Activity**: [3. Relationships and ERD](day2/3-create-relationships.md)
-- **Report-Back**: Show and Explain ERD
+- `09:40` **Activity**: [1. Problem Discovery](day2/1-messy-data.md) (10 mins)
+- `09:50` **Breakout**: [2. Identify Entities](day2/2-identify-entities.md) (10 mins)
+- `10:00` **Breakout**: [3. Relationships and ERD](day2/3-create-relationships.md) (20 mins)
+- `10:20` **Report-Back**: Show and Explain ERD (10 mins)
 
 ### Session 2
 
-- [Get repo and open SSMS](day2/clone-repo.md)
-- [SQL Demonstration](day2/4-create-database.md)
-- **Activity**: [Introduction to Python](day2/python-introduction.md)
-- Wrap-up the morning session
+- `10:50` **Breakout**: [Get repo and open SSMS](day2/clone-repo.md) (10 mins)
+- `11:00` [SQL Demonstration](day2/4-create-database.md) (30 mins)
+- `11:30` **Activity**: [Introduction to Python](day2/python-introduction.md) (40 mins)
+- `12:10` Wrap-up the morning session (10 mins)
 
 ### Session 3
 
-- Data Cleaning with Python
+- `13:20` Data Cleaning with Python (70 mins)
 
 ### Session 4
 
-- [Cloud Infrastructure Investigation](day2/infrastructure.md)
+- `14:50` [Cloud Infrastructure Investigation](day2/infrastructure.md) (50 mins)
 
 ---
