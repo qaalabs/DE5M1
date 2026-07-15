@@ -1,8 +1,6 @@
 ## The TechMart Challenge
 
-<a href="http://192.168.1.227:3000/s/de5m1-challenge" target="_blank">📒 Click here for group allocations</a>
-
-> You've been hired as data engineering consultants by TechMart. They want you to help them with their business problems.
+**You've been hired as data engineering consultants by TechMart. They want you to help them with their business problems.**
 
 Each group represents a different department that desperately needs better data solutions.
 
