@@ -5,8 +5,10 @@ dev_addr: '0.0.0.0:8000'
 # Navigation menu
 nav:
   - Overview: index.md
+  - Module KSBs: ksb.md
 
   - Agenda:
+    - Topics: agenda/index.md
     - Day 1: agenda/day1.md
     - Day 2: agenda/day2.md
 
@@ -30,6 +32,7 @@ not_in_nav: |
   404.md
   trainer.md
   DAY-setup.md
+  https://qaalabs.github.io/vmsetup/
   day1/database-dbio.md
   day2/1-messy-data.md
 
@@ -84,12 +87,13 @@ markdown_extensions:
   - pymdownx.tabbed
   - pymdownx.tasklist:
       custom_checkbox: true
-      clickable_checkbox: false
+      clickable_checkbox: true
   - pymdownx.tilde
 
 plugins:
   - search
   - glightbox
+  - mkdocs_quiz
 
 extra_javascript:
   - https://unpkg.com/mermaid/dist/mermaid.min.js
