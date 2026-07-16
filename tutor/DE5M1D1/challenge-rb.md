@@ -8,12 +8,12 @@
 
 ---
 
-## If groups get stuck
+## Summary ~ if groups get stuck
 
 - Group A: Customer Analytics ~ **we can't connect customer identities across systems**
 - Group B: Inventory & Supply Chain ~ **we're making inventory decisions blind**
 - Group C: Marketing & Campaigns ~ **we can't track which marketing actually works**
-- Group D: Financial Reporting ~ **manual reconciliation between systems that don't talk to each other**
+- Group D: Financial Reporting ~ **manual reconciliation between systems that aren't linked**
 - Group E: Operational Dashboards ~ **everything is reactive instead of proactive**
 - Group F: Data Governance & Security ~ **we don't know where all our customer data lives**
 

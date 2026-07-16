@@ -1,6 +1,6 @@
 # Business Content for your Scenario
 
-<mark>Create some notes covering:</mark>
+!!! tip "Create your own notes first ~ then we will go into breakout rooms with your group"
 
 ## Business Objectives
 

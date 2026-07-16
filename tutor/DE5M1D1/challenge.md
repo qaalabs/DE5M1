@@ -1,5 +1,7 @@
 ## <mark>Breakout into groups to discuss main data challenge</mark>
 
+<mark>⏰ 15 minutes is more than enough!</mark>
+
 ### Group allocations
 
 - Group A: Customer Analytics

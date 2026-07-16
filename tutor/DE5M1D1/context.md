@@ -1,4 +1,4 @@
-## <mark>Learners work on their own</mark>
+## <mark>Learners work first on their own</mark> ~ then go into groups
 
 ### Activity: Understanding Your Business Context
 
