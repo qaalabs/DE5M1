@@ -4,6 +4,15 @@ Give them the link:
 
 https://qaalabs.github.io/DE5M1/day1/business-context
 
+
+### Review your department brief again
+
+**Identify**: - Who are your key stakeholders and what do they really need?
+
+**Research**: - What does "success" look like from a business perspective?
+
+**Note**: - What are the consequences if this challenge isn't solved?
+
 ---
 
 ### Business Objectives

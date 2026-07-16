@@ -119,8 +119,4 @@ erDiagram
     STUDENT }o--o{ COURSE : enrols
 ```
 
-!!! question "QUESTION: Could you draw this diagram from a single spreadsheet, or does it only make sense once the data is split into separate tables?"
-
----
-
-!!! info "Mermaid also renders natively in GitHub `.md` files and in this site - worth a one-liner before handing over."
+!!! info "Mermaid also renders natively in GitHub **.md** files."
