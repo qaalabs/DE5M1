@@ -1,4 +1,4 @@
-# Breakout Activity: Identify Entities
+# Breakout Activity 2: Identify Entities
 
 Look at the messy data. What separate "things" need their own table?
 

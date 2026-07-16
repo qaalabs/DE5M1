@@ -1,4 +1,4 @@
-# Activity: Problem Discovery
+# Activity 1: Problem Discovery
 
 ## Your Task
 

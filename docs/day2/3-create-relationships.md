@@ -1,4 +1,4 @@
-# Breakout Activity: Add Columns & Relationships
+# Breakout Activity 3: Add Columns & Relationships
 
 ## Step 1: For each entity, decide:
 
