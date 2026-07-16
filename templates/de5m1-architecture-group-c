@@ -1,0 +1,44 @@
+---
+title: Architecture Design - Group C
+tags: DE5M1
+
+---
+
+# Architecture Design ~ Group C
+
+## Group A: Customer Analytics
+https://qaalabs.github.io/DE5M1/day1/scenario-brief-c/
+https://qaalabs.github.io/DE5M1/day1/architecture-design/
+
+- Data sources: Campaign data, social media, email metrics, conversion tracking
+- Key questions: ROI by channel, customer acquisition cost, campaign attribution
+
+---
+
+*Now you understand the business problem it is time to design a data engineering solution!*
+
+
+### Data Architecture
+*Decide on your data storage*
+
+Add your suggestions here ...
+
+
+### Data Quality Framework
+*Plan your approach to data quality*
+
+Add your suggestions here ...
+
+
+### Processing Pipeline
+*Design how data flows through your system*
+
+Add your suggestions here ...
+
+
+### Analytics & Output
+*Plan your analytics approach*
+
+Add your suggestions here ...
+
+
