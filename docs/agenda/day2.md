@@ -3,7 +3,7 @@
 ## Session 1
 
 - 🌅 Welcome to Day 2 of DE5 Module 1
-- **Activity**: 1. Problem Discovery
+- **Activity**: [1. Problem Discovery](../day2/1-messy-data.md)
 - **Breakout**: [2. Identify Entities](../day2/2-identify-entities.md)
 - **Breakout**: [3. Relationships and ERD](../day2/3-create-relationships.md)
 - **Report-Back**: Show and Explain ERD

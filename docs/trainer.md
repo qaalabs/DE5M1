@@ -12,8 +12,8 @@
 - `11:00` **Breakout**: [The TechMart Challenge](day1/group-scenarios.md) (10 mins)
 - `11:10` **Activity**: Challenge Investigation (20 mins)
 - `11:30` **Report-Back**: Department's Main Challenge (10 mins)
-- `11:40` **Breakout**: [Understanding the Business Context](day1/business-context.md) (10 mins)
-- `11:50` **Activity**: Understand the Business Context (20 mins)
+- `11:40` **Activity**: [Understanding the Business Context](day1/business-context.md) (10 mins)
+- `11:50` **Breakout**: Understand the Business Context (20 mins)
 - `12:10` **Report-Back**: Business Context (20 mins)
 
 ### Session 3

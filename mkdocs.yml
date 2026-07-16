@@ -20,6 +20,7 @@ nav:
     - "TechMart Business Scenario": day1/techmart-scenario.md
 
   - "Day 2 - Build":
+    - "1. Problem Discovery": day2/1-messy-data.md
     - "2. Identify Entities": day2/2-identify-entities.md
     - "3. Relationships and ERD": day2/3-create-relationships.md
     - "Get repo and open SSMS": day2/clone-repo.md
@@ -35,7 +36,6 @@ not_in_nav: |
   DAY-setup.md
   https://qaalabs.github.io/vmsetup/
   day1/database-dbio.md
-  day2/1-messy-data.md
   day1/scenario-brief-a.md
   day1/scenario-brief-b.md
   day1/scenario-brief-c.md

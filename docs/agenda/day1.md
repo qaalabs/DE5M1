@@ -14,8 +14,8 @@
 - **Breakout**: [The TechMart Challenge](../day1/group-scenarios.md)
 - **Activity**: Challenge Investigation
 - **Report-Back**: Department's Main Challenge
-- **Breakout**: [Understanding the Business Context](../day1/business-context.md)
-- **Activity**: Understand the Business Context
+- **Activity**: [Understanding the Business Context](../day1/business-context.md)
+- **Breakout**: Understand the Business Context
 - **Report-Back**: Business Context
 
 ## 🥪🥤 Lunch Break
