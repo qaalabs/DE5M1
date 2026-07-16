@@ -12,3 +12,7 @@
 - Multiple values in single cells
 - Missing data
 - Mixed data formats
+
+---
+
+!!! abstract "K5: The inherent risks of data such as incomplete data, ethical data sources and how to ensure data quality."

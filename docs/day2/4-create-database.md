@@ -158,3 +158,7 @@ Groups rows together for calculations (COUNT, SUM, etc.)
 
 ### ORDER BY
 Sorts results
+
+---
+
+!!! abstract "S12: Maintain a working knowledge of data use cases within organisations."

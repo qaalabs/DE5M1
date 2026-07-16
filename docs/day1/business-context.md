@@ -27,3 +27,7 @@
 ---
 
 > In groups, combine your individual research to create a clear picture of what success looks like for your department.
+
+---
+
+!!! abstract "B2: Works collaboratively with stakeholders and colleagues, developing strong working relationships to achieve common goals. Support an inclusive culture and treat technical and non- technical colleagues and stakeholders with respect."

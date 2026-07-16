@@ -45,3 +45,7 @@ Each group represents a different **TechMart** department that desperately needs
 - Data sources: All company data, access logs, data lineage, privacy requirements
 - Key questions: Data quality, access controls, GDPR compliance, audit trails
 
+---
+
+!!! abstract "S12: Maintain a working knowledge of data use cases within organisations."
+

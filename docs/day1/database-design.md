@@ -44,3 +44,7 @@ Answer the question: *How can we store this data in a relational database?*
     - Ideally use crows foot style notation
     - Use paper if no tool is available
 
+---
+
+!!! abstract "K3: Data normalisation principles and the advantages they achieve in databases for data protection, redundancy, and inconsistent dependency."
+

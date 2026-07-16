@@ -55,3 +55,7 @@ A visual representation showing:
 - Tables (entities)
 - Columns (attributes)
 - Relationships between tables
+
+---
+
+!!! abstract "K3: Data normalisation principles and the advantages they achieve in databases for data protection, redundancy, and inconsistent dependency."

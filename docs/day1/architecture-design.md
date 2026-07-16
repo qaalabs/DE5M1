@@ -41,3 +41,11 @@
 - **Descriptive analytics**: What happened? (dashboards, reports)
 - **Predictive analytics**: What might happen? (forecasts, trends)
 - **Prescriptive analytics**: What should we do? (recommendations, alerts)
+
+---
+
+!!! abstract "K19: Differences between structured, semi-structured, and unstructured data."
+
+!!! abstract "K4: Frameworks for data quality, covering dimensions such as accuracy, completeness, consistency, timeliness, and accessibility."
+
+!!! abstract "K27: The principles of descriptive, predictive and prescriptive analytics."

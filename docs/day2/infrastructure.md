@@ -230,3 +230,7 @@ Companies that use **both** cloud and on-premise - a mixed approach.
 - Use examples to make it concrete
 - It's OK to say "we found conflicting information" - infrastructure decisions are complex!
 
+---
+
+!!! abstract "K20: Types and uses of data engineering tools and applications in own organisation."
+
