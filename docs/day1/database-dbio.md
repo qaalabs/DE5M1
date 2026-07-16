@@ -21,44 +21,46 @@
 
 ## DB Diagrams
 
-```
-Table Customer {
-  customer_id int [pk, increment]
-  first_name varchar
-  last_name varchar
-  email varchar
-  phone varchar
-  address varchar
-  region varchar
-}
+```mermaid
+erDiagram
+    CUSTOMER {
+        int customer_id PK
+        string first_name
+        string last_name
+        string email
+        string phone
+        string address
+        string region
+    }
+    CATEGORY {
+        int category_id PK
+        string name
+    }
+    PRODUCT {
+        int product_id PK
+        int category_id FK
+        string name
+        string description
+        decimal price
+        int stock_quantity
+    }
+    ORDER {
+        int order_id PK
+        int customer_id FK
+        date order_date
+        string status
+        decimal total_amount
+    }
+    ORDER_ITEM {
+        int order_item_id PK
+        int order_id FK
+        int product_id FK
+        int quantity
+        decimal unit_price
+    }
 
-Table Category {
-  category_id int [pk, increment]
-  name varchar
-}
-
-Table Product {
-  product_id int [pk, increment]
-  category_id int [ref: > Category.category_id]
-  name varchar
-  description varchar
-  price decimal
-  stock_quantity int
-}
-
-Table Order {
-  order_id int [pk, increment]
-  customer_id int [ref: > Customer.customer_id]
-  order_date date
-  status varchar
-  total_amount decimal
-}
-
-Table OrderItem {
-  order_item_id int [pk, increment]
-  order_id int [ref: > Order.order_id]
-  product_id int [ref: > Product.product_id]
-  quantity int
-  unit_price decimal
-}
+    CUSTOMER ||--o{ ORDER : places
+    ORDER ||--o{ ORDER_ITEM : contains
+    PRODUCT ||--o{ ORDER_ITEM : "ordered in"
+    CATEGORY ||--o{ PRODUCT : contains
 ```

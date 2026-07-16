@@ -1,7 +1,5 @@
 ## <mark>Brief the learners on the Architecture design</mark>
 
-<a href="http://192.168.1.227:3000/s/de5m1-architecture" target="_blank">📒 Click here for text to paste into the chat</a>
-
 ### Introduce the 4 steps
 
 - Step 1: Data Architecture
