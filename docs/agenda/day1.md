@@ -30,9 +30,9 @@
 
 ## Session 4
 
-- **Demo**: Show the tool: dbdiagrams.io
-- [TechMart Business Scenario](../day1/techmart-scenario.md)
-- **Activity**: TechMart Database Design
+- **Demo**: [Introduce Mermaid Diagram Tool](../day1/create-diagram.md)
+- **Activity**: [TechMart Business Scenario](../day1/techmart-scenario.md)
+- **Breakout**: TechMart Database Design
 - **Report-Back**: TechMart Database Design
 
 ## 🎁 Wrap
