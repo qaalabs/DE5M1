@@ -1018,7 +1018,8 @@
 </ul>
 <p>Use <a href="../../day1/create-diagram/">Mermaid</a> in <strong>HedgeDoc</strong> to draw your Entity Relationship Diagram (ERD)</p>
 <p><strong>For example:</strong></p>
-<div class="highlight"><pre><span></span><code>erDiagram
+<div class="highlight"><pre><span></span><code> ```mermaid
+ erDiagram
     AUTHOR {
         int author_id PK
         string name
@@ -1029,6 +1030,7 @@
         string title
     }
     AUTHOR ||--o{ BOOK : writes
+ ```
 </code></pre></div>
 <div class="admonition note">
 <p class="admonition-title">Be prepared to share your diagram with the class.</p>
