@@ -14,20 +14,24 @@
 
 - **Breakout**: [Get repo and open SSMS](../day2/clone-repo.md)
 - [SQL Demonstration](../day2/4-create-database.md)
-- **Activity**: [Introduction to Python](../day2/python-introduction.md)
-- Wrap-up the morning session
+- **Slides**: Quality Data ~ Why It Matters
+- **Breakout**: [Data Quality Dimensions](../day2/quality-dimensions.md)
+- **Report-Back**: Data Quality Dimensions
 
 ## 🥪🥤 Lunch Break
 
 ## Session 3
 
-- Data Cleaning with Python
+- **Activity**: [Introduction to Python](../day2/python-introduction.md)
+- **Practice**: Data Cleaning with Python
 
 ## ☕ Afternoon Break
 
 ## Session 4
 
-- [Cloud Infrastructure Investigation](../day2/infrastructure.md)
+- **Activity**: Cloud Infrastructure ~ Setup
+- **Breakout**: [Cloud Infrastructure](../day2/infrastructure.md)
+- **Report-Back**: Cloud Infrastructure
 - **Activity**: 💯 Evaluation
 
 ## 🎁 Wrap

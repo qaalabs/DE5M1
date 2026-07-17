@@ -44,15 +44,19 @@
 
 - `10:50` **Breakout**: [Get repo and open SSMS](day2/clone-repo.md) (10 mins)
 - `11:00` [SQL Demonstration](day2/4-create-database.md) (30 mins)
-- `11:30` **Activity**: [Introduction to Python](day2/python-introduction.md) (40 mins)
-- `12:10` Wrap-up the morning session (10 mins)
+- `11:30` **Slides**: [Quality Data ~ Why It Matters](day2/data-quality.md) (10 mins)
+- `11:40` **Breakout**: [Data Quality Dimensions](day2/quality-dimensions.md) (20 mins)
+- `12:00` **Report-Back**: Data Quality Dimensions (20 mins)
 
 ### Session 3
 
-- `13:20` Data Cleaning with Python (70 mins)
+- `13:20` **Activity**: [Introduction to Python](day2/python-introduction.md) (20 mins)
+- `13:40` **Practice**: [Data Cleaning with Python](https://github.com/QAADE5/techmart/blob/main/python/python_cleaning.ipynb) (50 mins)
 
 ### Session 4
 
-- `14:50` [Cloud Infrastructure Investigation](day2/infrastructure.md) (50 mins)
+- `14:50` **Activity**: Cloud Infrastructure ~ Setup (10 mins)
+- `15:00` **Breakout**: [Cloud Infrastructure](day2/infrastructure.md) (20 mins)
+- `15:20` **Report-Back**: Cloud Infrastructure (20 mins)
 
 ---
