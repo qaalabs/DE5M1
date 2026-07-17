@@ -1017,6 +1017,19 @@
 <li>Include the Foreign Key relationships - as well as the cardinality (e.g. one-to-one; one-to-many)</li>
 </ul>
 <p>Use <a href="../../day1/create-diagram/">Mermaid</a> in <strong>HedgeDoc</strong> to draw your Entity Relationship Diagram (ERD)</p>
+<p><strong>For example:</strong></p>
+<div class="highlight"><pre><span></span><code>erDiagram
+    AUTHOR {
+        int author_id PK
+        string name
+    }
+    BOOK {
+        int book_id PK
+        int author_id FK
+        string title
+    }
+    AUTHOR ||--o{ BOOK : writes
+</code></pre></div>
 <p><em>Be prepared to share your diagram with the class.</em></p>
 <hr>
 <h2 id="key-concepts">Key Concepts</h2>
