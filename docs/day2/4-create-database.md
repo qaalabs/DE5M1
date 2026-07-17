@@ -36,7 +36,7 @@ SSMS can generate a visual diagram showing:
 - Lines showing relationships
 - Primary/Foreign key connections
 
-**Compare this to your designs from Session 1!**
+**Compare this to your designs from day 1!**
 
 ---
 
