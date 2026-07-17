@@ -767,10 +767,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#step-2-draw-you-enity-relationship-diagram" class="md-nav__link">
+  <a href="#step-2-draw-the-entity-relationship-diagram" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Step 2: Draw you Enity Relationship Diagram
+        Step 2: Draw the Entity Relationship Diagram
       
     </span>
   </a>
@@ -1001,14 +1001,22 @@
 <ul>
 <li>What makes each record unique?</li>
 <li>Example: CustomerID, ProductID</li>
+<li>Add this as a Primary Key (<code>PK</code>) to your diagram</li>
 </ul>
-<p><strong>How do your 2 entities connect?</strong></p>
+<p><strong>How do your entities connect?</strong></p>
 <ul>
-<li>Which table needs to reference the other?</li>
+<li>Which table needs to reference which other table?</li>
 <li>Example: Orders connect to Customers</li>
+<li>Add this as a Foreign Key (<code>FK</code>) to your diagram</li>
 </ul>
-<h2 id="step-2-draw-you-enity-relationship-diagram">Step 2: Draw you Enity Relationship Diagram</h2>
-<p>Use HedgeDoc to draw your Entity Relationship Diagram (ERD)</p>
+<h2 id="step-2-draw-the-entity-relationship-diagram">Step 2: Draw the Entity Relationship Diagram</h2>
+<ul>
+<li>Draw the ERD for all the entities you have identified. </li>
+<li>Include all relevant attributes</li>
+<li>Make sure each entity has a Primary Key (<code>PK</code>)</li>
+<li>Include the Foreign Key relationships - as well as the cardinality (e.g. one-to-one; one-to-many)</li>
+</ul>
+<p>Use <a href="../../day1/create-diagram/">Mermaid</a> in <strong>HedgeDoc</strong> to draw your Entity Relationship Diagram (ERD)</p>
 <p><em>Be prepared to share your diagram with the class.</em></p>
 <hr>
 <h2 id="key-concepts">Key Concepts</h2>
