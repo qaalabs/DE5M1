@@ -4,3 +4,7 @@ day1/scenario-brief-c.md
 day1/scenario-brief-d.md
 day1/scenario-brief-e.md
 day1/scenario-brief-f.md
+day2/infrastructure-a.md
+day2/infrastructure-b.md
+day2/infrastructure-c.md
+day2/infrastructure-d.md

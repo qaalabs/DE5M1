@@ -14,17 +14,42 @@
 
 - What makes each record unique?
 - Example: CustomerID, ProductID
+- Add this as a Primary Key (`PK`) to your diagram
 
-**How do your 2 entities connect?**
+**How do your entities connect?**
 
-- Which table needs to reference the other?
+- Which table needs to reference which other table?
 - Example: Orders connect to Customers
+- Add this as a Foreign Key (`FK`) to your diagram
 
-## Step 2: Draw you Enity Relationship Diagram
+## Step 2: Draw the Entity Relationship Diagram
 
-Use `draw.io` or MS Visio (or any other tool) to draw your Enity Relationship Diagram (ERD)
+- Draw the ERD for all the entities you have identified. 
+- Include all relevant attributes
+- Make sure each entity has a Primary Key (`PK`)
+- Include the Foreign Key relationships - as well as the cardinality (e.g. one-to-one; one-to-many)
 
-*Be prepared to share your diagram with the class.*
+Use [Mermaid](../day1/create-diagram.md) in **HedgeDoc** to draw your Entity Relationship Diagram (ERD)
+
+**For example:**
+
+```text
+ ```mermaid
+ erDiagram
+    AUTHOR {
+        int author_id PK
+        string name
+    }
+    BOOK {
+        int book_id PK
+        int author_id FK
+        string title
+    }
+    AUTHOR ||--o{ BOOK : writes
+ ```
+```
+
+!!! note "Be prepared to share your diagram with the class."
 
 ---
 
@@ -59,3 +84,4 @@ A visual representation showing:
 ---
 
 !!! abstract "K3: Data normalisation principles and the advantages they achieve in databases for data protection, redundancy, and inconsistent dependency."
+
