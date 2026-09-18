@@ -4,6 +4,7 @@
 
 ### Session 1
 
+- `09:30` **Slides**: 🌅 Welcome to Day 1 of DE5 Module 1 (10 mins)
 - `09:40` **Demo**: Explain the different VM options (10 mins)
 - `10:10` Introductions (30 mins)
 
@@ -35,6 +36,7 @@
 
 ### Session 1
 
+- `09:30` **Slides**: 🌅 Welcome to Day 2 of DE5 Module 1 (10 mins)
 - `09:40` **Activity**: [1. Problem Discovery](day2/1-messy-data.md) (10 mins)
 - `09:50` **Breakout**: [2. Identify Entities](day2/2-identify-entities.md) (10 mins)
 - `10:00` **Breakout**: [3. Relationships and ERD](day2/3-create-relationships.md) (20 mins)
@@ -42,7 +44,7 @@
 
 ### Session 2
 
-- `10:50` **Breakout**: [Get repo and open SSMS](day2/clone-repo.md) (10 mins)
+- `10:50` **Activity**: [Clone Repo and Open SSMS](day2/clone-repo.md) (10 mins)
 - `11:00` [SQL Demonstration](day2/4-create-database.md) (30 mins)
 - `11:30` **Slides**: [Quality Data ~ Why It Matters](day2/data-quality.md) (10 mins)
 - `11:40` **Breakout**: [Data Quality Dimensions](day2/quality-dimensions.md) (20 mins)
@@ -51,12 +53,12 @@
 ### Session 3
 
 - `13:20` **Activity**: [Introduction to Python](day2/python-introduction.md) (20 mins)
-- `13:40` **Practice**: [Data Cleaning with Python](https://github.com/QAADE5/techmart/blob/main/python/python_cleaning.ipynb) (50 mins)
+- `13:40` **Practice**: [Data Cleaning with Python](day2/python-cleaning.md) (50 mins)
 
 ### Session 4
 
-- `14:50` **Activity**: Cloud Infrastructure ~ Setup (10 mins)
-- `15:00` **Breakout**: [Cloud Infrastructure](day2/infrastructure.md) (20 mins)
+- `14:50` **Activity**: [Cloud Infrastructure ~ Setup](day2/infrastructure.md) (10 mins)
+- `15:00` **Breakout**: Cloud Infrastructure (20 mins)
 - `15:20` **Report-Back**: Cloud Infrastructure (20 mins)
 
 ---

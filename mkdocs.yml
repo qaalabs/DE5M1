@@ -1,11 +1,12 @@
 # Site name
 site_name: Module 1 - Fundamentals of Data Engineering
+site_url: https://qaalabs.github.io/DE5M1/
 dev_addr: '0.0.0.0:8000'
 
 # Navigation menu
 nav:
   - Overview: index.md
-  - Module KSBs: ksb.md
+  - Module KSBs: ksb/index.md
 
   - Agenda:
     - Topics: agenda/index.md
@@ -23,11 +24,11 @@ nav:
     - "1. Problem Discovery": day2/1-messy-data.md
     - "2. Identify Entities": day2/2-identify-entities.md
     - "3. Relationships and ERD": day2/3-create-relationships.md
-    - "Get repo and open SSMS": day2/clone-repo.md
+    - "Clone Repo and Open SSMS": day2/clone-repo.md
     - "SQL Demonstration": day2/4-create-database.md
     - "Data Quality Dimensions": day2/quality-dimensions.md
     - "Introduction to Python": day2/python-introduction.md
-    - "Cloud Infrastructure": day2/infrastructure.md
+    - "Cloud Infrastructure ~ Setup": day2/infrastructure.md
 
   - Resources: resources.md
 
@@ -35,16 +36,19 @@ not_in_nav: |
   404.md
   trainer.md
   DAY-setup.md
-  https://qaalabs.github.io/vmsetup/
   day1/database-dbio.md
   day2/data-quality.md
-  https://github.com/QAADE5/techmart/blob/main/python/python_cleaning.ipynb
+  day2/python-cleaning.md
   day1/scenario-brief-a.md
   day1/scenario-brief-b.md
   day1/scenario-brief-c.md
   day1/scenario-brief-d.md
   day1/scenario-brief-e.md
   day1/scenario-brief-f.md
+  day2/infrastructure-a.md
+  day2/infrastructure-b.md
+  day2/infrastructure-c.md
+  day2/infrastructure-d.md
 
 
 # Theme
