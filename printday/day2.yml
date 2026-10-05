@@ -1,0 +1,72 @@
+# Site name
+site_name: Module 1 - Fundamentals of Data Engineering
+use_directory_urls: false
+dev_addr: '0.0.0.0:8000'
+
+# Navigation menu
+nav:
+  - "Day 2 - Build":
+    - "1. Problem Discovery": day2/1-messy-data.md
+    - "2. Identify Entities": day2/2-identify-entities.md
+    - "3. Relationships and ERD": day2/3-create-relationships.md
+    - "Clone Repo and Open SSMS": day2/clone-repo.md
+    - "SQL Demonstration": day2/4-create-database.md
+    - "Data Quality Dimensions": day2/quality-dimensions.md
+    - "Introduction to Python": day2/python-introduction.md
+    - "Cloud Infrastructure ~ Setup": day2/infrastructure.md
+
+# Theme
+theme:
+    name: material
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - attr_list
+  - codehilite:
+      guess_lang: false
+  - def_list
+  - footnotes
+  - meta
+  - tables
+  - toc:
+      permalink: false
+      toc_depth: 2
+
+  - pymdownx.arithmatex
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink:
+      repo_url_shorthand: true
+      user: squidfunk
+      repo: mkdocs-material
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+  - pymdownx.tilde
+
+plugins:
+  - print-site:
+      enumerate_headings: false
+      add_table_of_contents: false
+      add_cover_page: true
+      cover_page_template: printday_cover.tpl
+
