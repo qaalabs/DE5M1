@@ -32,7 +32,7 @@
 - **Activity**: [Cloud Infrastructure ~ Setup](../day2/infrastructure.md)
 - **Breakout**: Cloud Infrastructure
 - **Report-Back**: Cloud Infrastructure
-- **Activity**: 💯 Evaluation
+- **Slides**: 💯 Evaluation
 
 ## 🎁 Wrap
 

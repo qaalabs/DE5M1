@@ -4,7 +4,7 @@
 
 - **Slides**: 🌅 Welcome to Day 1 of DE5 Module 1
 - **Demo**: Explain the different VM options
-- **Slides**: 🖥️ VM Setup
+- **Setup**: 🖥️ VM Setup
 - Introductions
 
 ## ☕ Morning Break

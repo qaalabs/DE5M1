@@ -60,5 +60,6 @@
 - `14:50` **Activity**: [Cloud Infrastructure ~ Setup](day2/infrastructure.md) (10 mins)
 - `15:00` **Breakout**: Cloud Infrastructure (20 mins)
 - `15:20` **Report-Back**: Cloud Infrastructure (20 mins)
+- `15:40` **Slides**: 💯 Evaluation (10 mins)
 
 ---
