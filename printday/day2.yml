@@ -5,15 +5,15 @@ dev_addr: '0.0.0.0:8000'
 
 # Navigation menu
 nav:
-  - "Day 2 - Build":
-    - "1. Problem Discovery": day2/1-messy-data.md
-    - "2. Identify Entities": day2/2-identify-entities.md
-    - "3. Relationships and ERD": day2/3-create-relationships.md
-    - "Clone Repo and Open SSMS": day2/clone-repo.md
-    - "SQL Demonstration": day2/4-create-database.md
-    - "Data Quality Dimensions": day2/quality-dimensions.md
+  - "Day 2 ~ Build":
+    - "1. Problem discovery": day2/1-messy-data.md
+    - "👥 2. Identify entities": day2/2-identify-entities.md
+    - "👥 3. Relationships and ERD": day2/3-create-relationships.md
+    - "Clone repo and open SSMS": day2/clone-repo.md
+    - "SQL demonstration": day2/4-create-database.md
+    - "👥 Data quality dimensions": day2/quality-dimensions.md
     - "Introduction to Python": day2/python-introduction.md
-    - "Cloud Infrastructure ~ Setup": day2/infrastructure.md
+    - "Cloud infrastructure ~ Setup": day2/infrastructure.md
 
 # Theme
 theme:

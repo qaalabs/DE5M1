@@ -1,39 +1,39 @@
-# Day 1 - Design
+# Day 1 ~ Design
 
 ## Session 1
 
-- **Slides**: 🌅 Welcome to Day 1 of DE5 Module 1
+- **Slides**: 🌅 Welcome to day 1 of module 1
 - **Demo**: Explain the different VM options
-- **Setup**: 🖥️ VM Setup
+- **Setup**: 🖥️ VM setup
 - Introductions
 
-## ☕ Morning Break
+## ☕ Morning break
 
 ## Session 2
 
-- **Breakout**: [The TechMart Challenge](../day1/group-scenarios.md)
-- **Activity**: Challenge Investigation
-- **Report-Back**: Department's Main Challenge
-- **Activity**: [Understanding the Business Context](../day1/business-context.md)
-- **Breakout**: Understand the Business Context
-- **Report-Back**: Business Context
+- **Breakout**: [👥 The TechMart challenge](../day1/group-scenarios.md)
+- **Activity**: Challenge investigation
+- **Report-Back**: Department's main challenge
+- **Activity**: [Understanding the business context](../day1/business-context.md)
+- **Breakout**: 👥 Understand the business context
+- **Report-Back**: Business context
 
-## 🥪🥤 Lunch Break
+## 🥪🥤 Lunch break
 
 ## Session 3
 
-- **Breakout**: [Architecture Design](../day1/architecture-design.md)
-- **Activity**: Architecture Design
-- **Report-Back**: Architecture Design
+- **Breakout**: [👥 Architecture design](../day1/architecture-design.md)
+- **Activity**: Architecture design
+- **Report-Back**: Architecture design
 
-## ☕ Afternoon Break
+## ☕ Afternoon break
 
 ## Session 4
 
-- **Demo**: [Introduce Mermaid Diagram Tool](../day1/create-diagram.md)
-- **Activity**: [TechMart Business Scenario](../day1/techmart-scenario.md)
-- **Breakout**: TechMart Database Design
-- **Report-Back**: TechMart Database Design
+- **Demo**: [Introduce Mermaid diagram tool](../day1/create-diagram.md)
+- **Activity**: [TechMart business scenario](../day1/techmart-scenario.md)
+- **Breakout**: 👥 TechMart database design
+- **Report-Back**: TechMart database design
 
 ## 🎁 Wrap
 

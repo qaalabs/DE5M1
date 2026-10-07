@@ -13,22 +13,22 @@ nav:
     - Day 1: agenda/day1.md
     - Day 2: agenda/day2.md
 
-  - "Day 1 - Design":
-    - "The TechMart Challenge": day1/group-scenarios.md
-    - "Understanding the Business Context": day1/business-context.md
-    - "Architecture Design": day1/architecture-design.md
-    - "Introduce Mermaid Diagram Tool": day1/create-diagram.md
-    - "TechMart Business Scenario": day1/techmart-scenario.md
+  - "Day 1 ~ Design":
+    - "👥 The TechMart challenge": day1/group-scenarios.md
+    - "Understanding the business context": day1/business-context.md
+    - "👥 Architecture design": day1/architecture-design.md
+    - "Introduce Mermaid diagram tool": day1/create-diagram.md
+    - "TechMart business scenario": day1/techmart-scenario.md
 
-  - "Day 2 - Build":
-    - "1. Problem Discovery": day2/1-messy-data.md
-    - "2. Identify Entities": day2/2-identify-entities.md
-    - "3. Relationships and ERD": day2/3-create-relationships.md
-    - "Clone Repo and Open SSMS": day2/clone-repo.md
-    - "SQL Demonstration": day2/4-create-database.md
-    - "Data Quality Dimensions": day2/quality-dimensions.md
+  - "Day 2 ~ Build":
+    - "1. Problem discovery": day2/1-messy-data.md
+    - "👥 2. Identify entities": day2/2-identify-entities.md
+    - "👥 3. Relationships and ERD": day2/3-create-relationships.md
+    - "Clone repo and open SSMS": day2/clone-repo.md
+    - "SQL demonstration": day2/4-create-database.md
+    - "👥 Data quality dimensions": day2/quality-dimensions.md
     - "Introduction to Python": day2/python-introduction.md
-    - "Cloud Infrastructure ~ Setup": day2/infrastructure.md
+    - "Cloud infrastructure ~ Setup": day2/infrastructure.md
 
   - Resources: resources.md
 
