@@ -5,6 +5,8 @@
       
       
       
+        <link rel="canonical" href="https://qaalabs.github.io/DE5M1/day2/1-messy-data/">
+      
       
         <link rel="prev" href="../../day1/techmart-scenario/">
       
@@ -16,15 +18,15 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
-        <title>1. Problem Discovery - Module 1 - Fundamentals of Data Engineering</title>
+        <title>1. Problem discovery - Module 1 - Fundamentals of Data Engineering</title>
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
       
       
 
@@ -107,7 +109,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1. Problem Discovery
+              1. Problem discovery
             
           </span>
         </div>
@@ -415,7 +417,7 @@
   <span class="md-ellipsis">
     
   
-    Day 1 - Design
+    Day 1 ~ Design
   
 
     
@@ -431,7 +433,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Day 1 - Design
+    Day 1 ~ Design
   
 
           </label>
@@ -451,7 +453,7 @@
   <span class="md-ellipsis">
     
   
-    The TechMart Challenge
+    👥 The TechMart challenge
   
 
     
@@ -479,7 +481,7 @@
   <span class="md-ellipsis">
     
   
-    Understanding the Business Context
+    Understanding the business context
   
 
     
@@ -507,7 +509,7 @@
   <span class="md-ellipsis">
     
   
-    Architecture Design
+    👥 Architecture design
   
 
     
@@ -535,7 +537,7 @@
   <span class="md-ellipsis">
     
   
-    Introduce Mermaid Diagram Tool
+    Introduce Mermaid diagram tool
   
 
     
@@ -563,7 +565,7 @@
   <span class="md-ellipsis">
     
   
-    TechMart Business Scenario
+    TechMart business scenario
   
 
     
@@ -611,7 +613,7 @@
   <span class="md-ellipsis">
     
   
-    Day 2 - Build
+    Day 2 ~ Build
   
 
     
@@ -627,7 +629,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Day 2 - Build
+    Day 2 ~ Build
   
 
           </label>
@@ -656,7 +658,7 @@
   <span class="md-ellipsis">
     
   
-    1. Problem Discovery
+    1. Problem discovery
   
 
     
@@ -674,7 +676,7 @@
   <span class="md-ellipsis">
     
   
-    1. Problem Discovery
+    1. Problem discovery
   
 
     
@@ -744,7 +746,7 @@
   <span class="md-ellipsis">
     
   
-    2. Identify Entities
+    👥 2. Identify entities
   
 
     
@@ -772,7 +774,7 @@
   <span class="md-ellipsis">
     
   
-    3. Relationships and ERD
+    👥 3. Relationships and ERD
   
 
     
@@ -800,7 +802,7 @@
   <span class="md-ellipsis">
     
   
-    Get repo and open SSMS
+    Clone repo and open SSMS
   
 
     
@@ -828,7 +830,7 @@
   <span class="md-ellipsis">
     
   
-    SQL Demonstration
+    SQL demonstration
   
 
     
@@ -856,7 +858,7 @@
   <span class="md-ellipsis">
     
   
-    Data Quality Dimensions
+    👥 Data quality dimensions
   
 
     
@@ -912,7 +914,7 @@
   <span class="md-ellipsis">
     
   
-    Cloud Infrastructure
+    Cloud infrastructure ~ Setup
   
 
     
@@ -1292,9 +1294,10 @@ input[type="radio"].wrong {
   z-index: 3; /* Below Material header (z-index: 4) but above page content */
 }
 
-/* Show mobile tracker only on small screens (mobile/tablet) */
-/* Material breakpoint: up to 76.1875em (1219px) */
-@media screen and (max-width: 76.1875em) {
+/* Show the mobile tracker only when the secondary sidebar (and its progress
+   widget) is hidden. Material reveals .md-sidebar--secondary at min-width: 60em,
+   so the mobile tracker must stop at 60em - 1px to avoid showing both at once. */
+@media screen and (max-width: 59.9375em) {
   .quiz-progress-mobile {
     display: block;
   }
@@ -1533,7 +1536,7 @@ window.mkdocsQuizConfig = {
   progressSidebarPosition: "top"
 };
 </script><script type="text/javascript" defer="">// Wrap everything in an IIFE to avoid variable redeclaration issues
-// when Material for MkDocs instant navigation reloads the page
+// when Material theme instant navigation reloads the page
 (function () {
   // Constants
   const STORAGE_KEY_PREFIX = "quiz_progress_";
@@ -2212,7 +2215,7 @@ window.mkdocsQuizConfig = {
       if (headerLink) {
         const handler = (e) => {
           // Let the browser handle the anchor navigation normally
-          // This prevents Material for MkDocs from intercepting it as a page navigation
+          // This prevents Material themes from intercepting it as a page navigation
           e.stopPropagation();
         };
         addTrackedEventListener(headerLink, "click", handler);
@@ -2504,7 +2507,7 @@ window.mkdocsQuizConfig = {
 
       const submitHandler = (event) => {
         event.preventDefault();
-        event.stopPropagation(); // Prevent Material theme from intercepting form submission
+        event.stopPropagation(); // Prevent Material themes from intercepting form submission
         let is_correct = false;
         let selectedValues = [];
         let section = quiz.querySelector("section");
@@ -2676,7 +2679,7 @@ window.mkdocsQuizConfig = {
     initializePage();
   }
 
-  // Material for MkDocs instant navigation support
+  // Material theme instant navigation support
   // Cleanup and reinitialize when navigating between pages
   if (typeof document$ !== "undefined") {
     // Unsubscribe from any previous subscription to prevent duplicate handlers
@@ -2686,7 +2689,7 @@ window.mkdocsQuizConfig = {
       window._mkdocsQuizSubscription.unsubscribe();
     }
 
-    // Material theme with instant navigation is active
+    // A Material theme with instant navigation is active
     window._mkdocsQuizSubscription = document$.subscribe(() => {
       cleanup(); // Remove old event listeners to prevent memory leaks
       // Reinitialize everything for the new page
@@ -2747,7 +2750,7 @@ window.mkdocsQuizConfig = {
       <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["toc.integrate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
       
