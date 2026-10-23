@@ -178,3 +178,4 @@ cython_debug/
 # Claude files
 CLAUDE.md
 .claude/
+.agents/
