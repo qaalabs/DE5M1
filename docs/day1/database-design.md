@@ -1,50 +1,33 @@
 # TechMart Database Design
 
-## The Problem
-
-TechMart's **Customer Orders Spreadsheet** spreadsheet looks like this:
-
-- https://qaalabs.github.io/DE5M1/day1/messy_spreadsheet.html
-
-## Major problems with this data:
-
-- **Data Duplication**: Customer details repeated for every order
-- **Inconsistent Formats**: Dates, categories, status values all different
-- **Multiple Products per Row**: Can't properly track individual items
-- **Missing Order IDs**: How do we track what belongs together?
-- **No Data Integrity**: Same customer with different emails/phones
-- **Hard to Query**: Try finding "all customers who bought gaming products"!
-- **Storage Waste**: Repeating the same customer info hundreds of times
-- **Update Nightmares**: Customer moves house = update 50+ rows!
-
----
+> TechMart run their business on spreadsheets. You have read the [scenario](techmart-scenario.md) - now design the database that replaces them.
 
 ## Your task
 
-Answer the question: *How can we store this data in a relational database?*
+Answer the question: *What does TechMart need to store, and how does it connect?*
 
-### Step 1: Identify entities and relationships
+### Step 1: Identify the entities
 
-1. Identify and make a list of the entities.
-2. Using the list, make a list of entities and their relationships
+- List the "things" TechMart needs to store - each one will become a table
+- **Hint:** look for the nouns in the scenario's pain points and business questions
 
-### Step 2: Identifying the tables, columns, and relationships
+### Step 2: Add the relationships
 
-1. Identify and make a list of the tables and columns that you think are needed
-2. Decide what linking tables are needed, if any.
+- How do your entities connect? (e.g. a customer places orders)
+- For each link, is it one-to-one or one-to-many?
 
-### Step 3: Create a diagram
+### Step 3: Sketch it
 
-1. Identify and make a list of the tables and columns needed to create a Logical Diagram from your Conceptual one.
-2. Decide what linking tables are needed, if any.
-3. Draw these tables, columns, and relations as a diagram.
+- Draw your entities and relationships in Mermaid on your group's `notes.qaalabs.com` page
+- Use paper if you prefer
 
-!!! note 
-    - Use whatever tool you prefer or have available
-    - Ideally use crows foot style notation
-    - Use paper if no tool is available
+!!! note
+    - You don't need columns, data types or keys yet - that comes tomorrow
+    - Check your design makes the scenario's **Key Business Questions** easy to answer
+
+!!! warning "Keep a copy of your group's design"
+    Bookmark your group's page or take a screenshot. Tomorrow you will be in a new group and bring your design with you.
 
 ---
 
 !!! abstract "K3: Data normalisation principles and the advantages they achieve in databases for data protection, redundancy, and inconsistent dependency."
-

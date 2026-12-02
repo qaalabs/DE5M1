@@ -9,6 +9,7 @@
 
 - 6 groups (A-F), one TechMart department each, about 3 per group
 - Keep the same groups all day - each group carries its department through the challenge, business context and architecture
+- Groups are mixed on Day 2, so at ~DATABASE~ make sure everyone keeps a copy of their group's design
 
 #### Session 2
 
