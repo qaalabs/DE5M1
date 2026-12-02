@@ -14,6 +14,7 @@ nav:
     - "👥 Architecture design": day1/architecture-design.md
     - "Introduce Mermaid diagram tool": day1/create-diagram.md
     - "TechMart business scenario": day1/techmart-scenario.md
+    - "👥 TechMart database design": day1/database-design.md
 
 # Theme
 theme:

@@ -32,7 +32,7 @@
 
 - **Demo**: [Introduce Mermaid diagram tool](../day1/create-diagram.md)
 - **Activity**: [TechMart business scenario](../day1/techmart-scenario.md)
-- **Breakout**: 👥 TechMart database design
+- **Breakout**: [👥 TechMart database design](../day1/database-design.md)
 - **Report-Back**: TechMart database design
 
 ## 🎁 Wrap

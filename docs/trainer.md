@@ -27,7 +27,7 @@
 
 - `15:00` **Demo**: [Introduce Mermaid diagram tool](day1/create-diagram.md) (10 mins)
 - `15:10` **Activity**: [TechMart business scenario](day1/techmart-scenario.md) (10 mins)
-- `15:20` **Breakout**: 👥 TechMart database design (20 mins)
+- `15:20` **Breakout**: [👥 TechMart database design](day1/database-design.md) (20 mins)
 - `15:40` **Report-Back**: [TechMart database design](day1/database-dbio.md) (10 mins)
 
 ---
