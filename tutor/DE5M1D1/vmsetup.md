@@ -9,3 +9,9 @@
 - Ask who needs LOD access ~ *then give them the LOD instructions*
 - Ask them to let you know when they are done
 
+### Text for the WebEx Chat
+```text
+## VM Setup Details
+https://qaalabs.github.io/vmsetup/
+```
+
