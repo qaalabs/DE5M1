@@ -10,16 +10,17 @@ nav:
 
   - Agenda:
     - Topics: agenda/index.md
-    - Day 1: agenda/day1.md
+    - Day 2: agenda/day2.md
 
-  - "Day 1 ~ Design":
-    - "👥 The TechMart challenge": day1/group-scenarios.md
-    - "Understanding the business context": day1/business-context.md
-    - "👥 Architecture design": day1/architecture-design.md
-    - "Architecture design": day1/architecture-design.md
-    - "Introduce Mermaid diagram tool": day1/create-diagram.md
-    - "TechMart business scenario": day1/techmart-scenario.md
-    - "👥 TechMart database design": day1/database-design.md
+  - "Day 2 ~ Build":
+    - "1. Problem discovery": day2/1-messy-data.md
+    - "👥 2. Identify entities": day2/2-identify-entities.md
+    - "👥 3. Relationships and ERD": day2/3-create-relationships.md
+    - "Clone repo and open SSMS": day2/clone-repo.md
+    - "SQL demonstration": day2/4-create-database.md
+    - "👥 Data quality dimensions": day2/quality-dimensions.md
+    - "Introduction to Python": day2/python-introduction.md
+    - "Cloud infrastructure ~ Setup": day2/infrastructure.md
 
   - Resources: resources.md
 
