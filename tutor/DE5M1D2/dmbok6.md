@@ -9,3 +9,9 @@
     - Find or invent an **example** of each dimension going wrong
     - Think about how it would apply to **TechMart's data** specifically - the CSV they've already seen this morning
 - Circulate and nudge pairs stuck on "example" toward the messy CSV: duplicate emails, inconsistent categories, mixed date formats are all dimension failures already sitting in front of them
+
+### Text for the WebEx chat
+```text
+## Data Quality Dimensions
+https://qaalabs.github.io/DE5M1/day2/quality-dimensions
+```

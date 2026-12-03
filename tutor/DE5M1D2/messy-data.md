@@ -2,9 +2,6 @@
 
 Share screen with messy data CSV as well as giving them the link in the chat
 
-Here is the link to the TechMart Customer Orders Spreadsheet: 
-https://qaalabs.github.io/DE5M1/day2/techmart_messy_data.csv
-
 ### Task
 
 1. Open the CSV: `techmart_messy_data.csv` 
@@ -19,3 +16,10 @@ https://qaalabs.github.io/DE5M1/day2/techmart_messy_data.csv
 - Missing data
 - Mixed data formats
 
+### Text for the WebEx chat
+```text
+## TechMart Customer Orders Spreadsheet
+https://qaalabs.github.io/DE5M1/day2/techmart_messy_data.csv
+
+In the chat, write: What data problems do you see?
+```

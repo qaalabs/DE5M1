@@ -2,12 +2,12 @@
 
 **Notebook:** `python/python_cleaning.ipynb` (in the `techmart` repo cloned this morning at SSMS-SETUP)
 
-**Solution key:** `python/python_cleaning.txt` - trainer reference only, don't hand this to learners; use it to unblock a stuck group rather than posting the answer
+**Solution key:** `python/python_cleaning.txt` - learners have this in the repo too; encourage them to try each challenge before looking
 
-### Timing
+### Pacing
 
-- Part 1: Load and Explore (10 mins)
-- Part 2: Data Cleaning Challenges (50 mins)
+- Part 1: Load and Explore
+- Part 2: Data Cleaning Challenges
 
 Beginners: aim to finish Challenges 1-2 solidly rather than rushing all 5
 
