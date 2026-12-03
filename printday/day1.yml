@@ -12,6 +12,7 @@ nav:
     - "👥 The TechMart challenge": day1/group-scenarios.md
     - "Understanding the business context": day1/business-context.md
     - "👥 Architecture design": day1/architecture-design.md
+    - "Architecture design": day1/architecture-design.md
     - "Introduce Mermaid diagram tool": day1/create-diagram.md
     - "TechMart business scenario": day1/techmart-scenario.md
     - "👥 TechMart database design": day1/database-design.md

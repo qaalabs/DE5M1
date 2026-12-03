@@ -20,7 +20,7 @@
 ### Session 3
 
 - `13:30` **Breakout**: [👥 Architecture design](day1/architecture-design.md) (10 mins)
-- `13:40` **Activity**: Architecture design (40 mins)
+- `13:40` **Activity**: [Architecture design](day1/architecture-design.md) (40 mins)
 - `14:20` **Report-Back**: Architecture design (20 mins)
 
 ### Session 4

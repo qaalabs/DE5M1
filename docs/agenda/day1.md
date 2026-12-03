@@ -23,7 +23,7 @@
 ## Session 3
 
 - **Breakout**: [👥 Architecture design](../day1/architecture-design.md)
-- **Activity**: Architecture design
+- **Activity**: [Architecture design](../day1/architecture-design.md)
 - **Report-Back**: Architecture design
 
 ## ☕ Afternoon break
