@@ -1,12 +1,12 @@
-## DE5M1 Day 2: Pre-Day Setup Tasks
+#### Session 1
 
-#### Tasks
+- 09:50  2. Identify entities (breakout)
+- 10:00  3. Relationships and ERD (breakout)
 
-- Paste the GoToMyPC details into the chat
-- Create one `notes.qaalabs.com` page per Day 2 group for the ERDs, ready to share at ~RELATIONSHIPS~
+#### Session 2
 
-#### Breakout Rooms
+- 11:40  Data quality dimensions (breakout)
 
-- Mix the groups - put people from different Day 1 groups together
-- Each person brings their own Day 1 database design, so every new group starts with several designs to compare
-- Keep the new groups for ~ENTITIES~ and ~RELATIONSHIPS~ (they present at ~ERD-RB~)
+#### Session 4
+
+- 15:00  Cloud infrastructure (breakout)
